@@ -1,0 +1,12 @@
+torch>=2.4
+torchvision>=0.19
+open_clip_torch>=2.26
+transformers>=4.44
+huggingface_hub>=0.24
+pyarrow>=15
+pandas>=2.0
+matplotlib>=3.8
+Pillow>=10
+pytest>=8
+nbconvert>=7
+ipykernel>=6

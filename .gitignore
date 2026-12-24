@@ -1,0 +1,13 @@
+# Datasets, weights and local environments are never committed
+data/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.parquet
+.env
+venv*/
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
