@@ -1,0 +1,1364 @@
+question_id,image_id,question_type,question,answer,prediction,correct
+03625713,1057,query,Which side of the picture is the tray on?,left,right,0
+03625663,1057,compare,Are the tray and the bowl made of the same material?,yes,yes,1
+15193451,1159352,verify,Is this a dark brown table?,yes,no,0
+15193497,1159352,query,Where is that table?,floor,laptop,0
+16889919,1159654,query,What appliance is to the right of the toddler that is to the right of the cabinet?,dishwasher,shirt,0
+16889773,1159654,verify,Are there any pillows to the right of the dog near the dishwasher?,no,no,1
+01343725,1159711,query,What is the sink on?,counter,table,0
+01343815,1159711,verify,Does the towel hang over the white sink?,yes,no,0
+10611051,1159729,query,What kind of furniture is to the right of the glass bowl?,cabinets,chair,0
+10610937,1159729,logical,Are there black bowls or dishwashers?,yes,yes,1
+12105656,1159745,query,What is the color of the helmet in the top part?,red,blue,0
+12105812,1159745,query,What is the bat made of?,metal,shirt,0
+08206235,1159778,choose,Is that door silver or maybe blue?,silver,long,0
+08206173,1159778,query,What kind of appliance is to the right of the paper towel?,oven,table,0
+16433896,1159963,compare,Is the color of the sky the same as that of the tent?,yes,yes,1
+16434098,1159963,verify,Does the boy to the right of the person wear a hat?,yes,yes,1
+01501562,1160074,verify,Are there any men to the left of the girl on the right?,yes,yes,1
+01501559,1160074,query,Which color is the coat the man is wearing?,gray,black,0
+01502204,1160078,choose,Is the chair to the right or to the left of the blanket?,right,right,1
+01502169,1160078,choose,"Which side is the chair on, the left or the right?",right,right,1
+15929559,1160254,choose,"On which side of the photo is the camera, the left or the right?",right,left,0
+15929416,1160254,verify,Is the man to the right of the glasses wearing a necktie?,yes,yes,1
+011007187,1189,query,What is on the shelf?,bottle,table,0
+011007106,1189,compare,Is the towel the same color as the bottle?,no,yes,0
+1946719,1377,verify,Are there people to the left of the bike near the table?,yes,yes,1
+1946872,1377,query,Which kind of clothing is white?,shirt,shirt,1
+08519479,1421,verify,Does the small car look silver?,no,yes,0
+08519450,1421,query,On which side are the people?,left,left,1
+10351180,150295,logical,Are there any fences or ropes?,yes,no,0
+10351275,150295,choose,Is the small flag blue or red?,blue,blue,1
+02845279,150433,query,Who is wearing pants?,woman,man,0
+02845042,150433,query,On which side of the picture is the minivan?,right,right,1
+0699921,150549,logical,Are there either doors or cars?,yes,no,0
+0699939,150549,logical,Are there white doors or windows?,no,no,1
+09725348,1526,query,Which color is the wide book that is to the left of the keyboard?,orange,black,0
+09725443,1526,choose,Does the screen look black or blue?,black,black,1
+1168057,1575,query,How wide is the river near the buildings?,wide,long,0
+1168065,1575,logical,Is the river near the buildings deep and calm?,yes,yes,1
+16880895,1592000,logical,Are there both couches and pillows in this photo?,yes,no,0
+16880899,1592000,query,What is the piece of furniture that is to the left of the figurines on the shelf?,couch,chair,0
+13949689,1592103,verify,Are there any laptops to the right of the person that is wearing pants?,no,yes,0
+13950119,1592103,query,What's lying on the floor?,rug,table,0
+13350186,1592539,logical,Are there any apples or bags?,yes,yes,1
+13350197,1592539,logical,Are there either any containers or marshmallows?,no,yes,0
+08293936,1592570,query,Which kind of vehicle is it?,van,car,0
+08293958,1592570,query,What is the vehicle to the left of the man?,van,car,0
+14937505,1592581,query,On which side of the photo is the yellow curtain?,left,left,1
+14937817,1592581,choose,"In which part is the picture, the right or the left?",left,left,1
+10165738,1592634,query,What is the device to the left of the bottle on the right?,remote control,laptop,0
+10165788,1592634,verify,Is the man with the ring sitting on a bed?,no,no,1
+03604572,1592688,query,Which kind of furniture is it?,couch,chair,0
+03604528,1592688,query,What is the device in the scene?,monitor,laptop,0
+181052152,1592847,choose,Is the house black or tan?,tan,blue,0
+181052159,1592847,verify,Do you see any houses by the road?,yes,no,0
+1274315,1593102,logical,Are there fruits or apples?,yes,no,0
+1274341,1593102,choose,Does the apple look green or white?,white,black,0
+07154745,1841,logical,Do the white trailer and the parked car to the left of the other car both have small size?,yes,no,0
+07154637,1841,logical,Is the car that is to the left of the other car small and maroon?,no,no,1
+12888824,1888,verify,Is the statue to the left of the man in the middle of the picture?,no,no,1
+12888825,1888,choose,Is the statue to the right or to the left of the man in the middle of the image?,right,right,1
+09469585,2001,query,What is the lamp sitting on?,table,metal,0
+09469628,2001,choose,"What kind of furniture is the telephone sitting on, a table or a nightstand?",table,chair,0
+08773774,2315907,choose,Is the bear to the left or to the right of the person on the left?,right,left,0
+08773751,2315907,logical,Is there a bear or a dog in the photo?,yes,yes,1
+19372009,2315941,logical,Are there both an apple and a plate in the photograph?,yes,no,0
+19372027,2315941,query,What fruit is red?,apple,chair,0
+14922802,2316705,compare,Do the frame and the door have a different colors?,yes,yes,1
+14922821,2316705,verify,Do you see trains there?,yes,yes,1
+17212820,2316790,query,What color is this meter?,green,blue,0
+17212766,2316790,query,On which side of the photo is the man?,left,right,0
+19900076,2316836,verify,Are there any pots that are not blue?,yes,yes,1
+19900154,2316836,query,On which side of the image are the bowls?,right,left,0
+19901727,2316839,verify,Is the black vegetable in the pasta in the top part of the photo?,yes,yes,1
+19902071,2316839,query,What food is to the right of the squash?,pasta,hot dog,0
+10662470,2316905,query,Which kind of device is on the desk?,keyboard,chair,0
+10662285,2316905,verify,Is there a woman in the photograph?,no,no,1
+091008477,2317130,verify,Are the walnuts on the right side?,no,yes,0
+091008616,2317130,query,What fruit is to the left of the blueberries?,strawberry,chair,0
+00666006,2317322,query,What is lying next to the plate?,carrot,hot dog,0
+00666086,2317322,query,What is the vegetable that is lying on top of the plate called?,potato,hot dog,0
+12930465,2317559,verify,Do you see any grass there that is not brown?,yes,no,0
+12930468,2317559,logical,Are there either any sugar packets or fences in this scene?,no,no,1
+13855956,2317841,verify,Are there any kites in the sky?,yes,yes,1
+13855935,2317841,verify,Are the people to the left of the fence wearing a coat?,no,yes,0
+07837233,2318182,verify,Is this an image of a beach?,no,no,1
+07837294,2318182,choose,Does the zebra's mane seem to be white or brown?,white,blue,0
+022429,2318349,query,What is she looking at?,cell phone,shirt,0
+022344,2318349,query,Which color do you think is the leather bag?,brown,white,0
+02995754,2318396,query,What is the weather like in this photo?,cloudless,grass,0
+02995842,2318396,query,What type of vehicle is under the gas station that is below the sky?,truck,bus,0
+1542405,2318905,verify,Is that guy on a surfboard?,no,yes,0
+1542564,2318905,choose,Is the chair to the right or to the left of the guy that is typing on the laptop?,right,left,0
+13877142,2318977,query,Where is the bed?,floor,hat,0
+13877139,2318977,query,What type of furniture is on the floor?,bed,chair,0
+1079927,2319039,query,What is in front of the necktie?,coat,shirt,0
+1079936,2319039,verify,Is the necktie behind the coat?,yes,yes,1
+08608943,2319662,query,Of what size is the barn?,small,large,0
+08608849,2319662,verify,Is it outdoors?,yes,yes,1
+0623763,2319837,query,The skirt the woman is wearing has what color?,white,black,0
+0623867,2319837,query,Who is wearing a skirt?,woman,man,0
+13732661,2319956,logical,Are there both chairs and cabinets in this picture?,no,no,1
+13732507,2319956,logical,Are there either any blinds or towels?,yes,no,0
+18543981,2320356,choose,Are the players to the right or to the left of the man on the left?,right,right,1
+18544154,2320356,verify,Are there any men to the right of the frisbee that the people are to the right of?,no,no,1
+00975928,2320407,query,Which side of the photo is the red backpack on?,right,right,1
+00975878,2320407,verify,Is the shirt black?,yes,yes,1
+06913955,2320767,verify,Is the man to the right of the helmet carrying a backpack?,yes,yes,1
+06914091,2320767,verify,Are there helmets to the left of the pine trees?,yes,yes,1
+05103787,2321065,logical,Do you see both pizzas and tablecloths there?,no,yes,0
+05103844,2321065,choose,Is the book in the bottom or in the top part of the photo?,top,top,1
+067998,2321166,query,What kind of furniture is to the right of the shelf?,drawers,chair,0
+067953,2321166,logical,Is there a pillow or a clock in this image?,no,no,1
+18435895,2321647,query,What is the girl wearing?,scarf,shirt,0
+18435798,2321647,query,Of what color are the jeans?,gray,white,0
+151050035,2322576,query,What is on the window frame?,vase,laptop,0
+151049976,2322576,verify,Is the pillow on the left side?,no,no,1
+01209229,2322610,verify,Is the brown cat on the left side?,no,no,1
+01209263,2322610,query,What is the cat doing?,looking up,hot dog,0
+01209853,2322615,logical,Are there dips or carrots?,yes,yes,1
+01209876,2322615,query,What vegetables are to the right of the bananas in the center?,carrots,hot dog,0
+0957797,2323109,logical,Are there both men and women in this photo?,yes,yes,1
+0957527,2323109,choose,Is it indoors or outdoors?,outdoors,bus,0
+0328478,2323225,logical,Is there any zebra or spider in this picture?,yes,no,0
+0328466,2323225,logical,Are there bears or zebras?,yes,no,0
+17224161,2323396,verify,Does the cone on the road look white?,yes,no,0
+17224242,2323396,query,Who is wearing the shoes?,man,man,1
+01420256,2323535,query,What is in the pot?,liquid,hot dog,0
+01420251,2323535,verify,Do you see any food to the right of the knife on the right?,no,yes,0
+09392314,2323628,verify,Do you see a chair to the left of the bottle in the middle of the picture?,no,yes,0
+09392372,2323628,query,What is the drink to the left of the wineglass the person is to the right of?,wine,shirt,0
+03665586,2323700,query,Which color do you think the shirt is?,black,black,1
+03665679,2323700,logical,Does the bathtub look round and white?,yes,yes,1
+13168719,2324119,logical,Are there any statues or bicycles?,yes,yes,1
+13168941,2324119,query,On which side of the picture is the woman?,right,left,0
+15537259,2324161,query,What type of place do you think it is?,ocean,skateboard,0
+15537289,2324161,verify,Does that surfboard look blue?,no,yes,0
+13629568,2324176,query,Who is wearing a shirt?,bus driver,man,0
+13629474,2324176,logical,Are there both letters and buses in this image?,yes,no,0
+12576777,2324202,logical,Does the pillow that is to the right of the other pillow look white and small?,no,no,1
+12576771,2324202,query,What is the size of the white pillow?,large,man,0
+14144625,2324283,query,What's the policeman on?,motorcycle,shirt,0
+14144623,2324283,query,Who is on the motorcycle?,policeman,man,0
+14144098,2324286,verify,Does the jacket look blue?,yes,no,0
+14144005,2324286,query,What is on the bike?,logo,shirt,0
+05305337,2324606,verify,Is the dishwasher on the right side?,yes,no,0
+05305323,2324606,logical,Are there any black doors or windows?,no,no,1
+00232509,2324726,query,What is the sign hanging on?,street light,grass,0
+00232734,2324726,choose,Is the girl to the right or to the left of the bag that is to the right of the man?,right,left,0
+041034371,2324917,query,What are the items of furniture to the right of the box that looks green?,chairs,chair,0
+041034439,2324917,query,On which side of the image is the man?,right,left,0
+13144291,2324933,verify,Are there any napkins to the left of the tap on the left side?,yes,yes,1
+13144246,2324933,query,What is in the container to the right of the faucet?,towels,hot dog,0
+19388687,2325119,query,What vegetables are in the tray?,beans,hat,0
+19388942,2325119,choose,Is the pan in the top or in the bottom?,bottom,top,0
+04407085,2325145,verify,Is this man wearing jeans?,no,yes,0
+04407082,2325145,query,Who is wearing goggles?,man,man,1
+18234702,2325219,query,Which side of the image are the houses on?,right,left,0
+18234804,2325219,query,Who is wearing trousers?,man,large,0
+14115980,2325221,query,What is the man wearing?,hat,shirt,0
+14115937,2325221,choose,Is the sweater gray or red?,gray,white,0
+16998360,2325870,verify,Is the cat playing frisbee?,no,no,1
+16998350,2325870,choose,Does the cap look white or blue?,white,black,0
+12176870,2326147,verify,Is the box in the bottom part of the photo?,yes,no,0
+12176878,2326147,verify,Do you see any umpires to the left of the catcher that is wearing a mask?,no,no,1
+04132433,2326282,choose,Are the long curtains to the left or to the right of the pillow that is to the left of the chair?,left,right,0
+04132043,2326282,query,What size is the long couch?,large,man,0
+04792324,2326327,query,What is the boy to the left of the skateboard wearing?,t-shirt,jacket,0
+04792444,2326327,query,How old is the boy to the right of the skateboard?,young,jacket,0
+01408817,2326710,query,What is the item of furniture inside the appliance that is not closed?,shelf,chair,0
+01408651,2326710,query,Which kind of fast food is to the right of the ladder?,pizza,hot dog,0
+02588307,2326899,logical,Are there any black bowls or towels?,yes,yes,1
+02588176,2326899,choose,Is the pouch near the laptop computer blue or dark?,dark,black,0
+17475783,2327279,query,Who is in front of the white device?,man,man,1
+17475739,2327279,query,Which color is the shirt that the lady wears?,dark blue,white,0
+06158134,2327574,logical,Are there either any giraffes or goats in the image?,yes,yes,1
+06158139,2327574,choose,Is this a goat or a cow?,goat,long,0
+08532052,2327666,verify,Is the computer on the right of the picture?,yes,no,0
+08531973,2327666,verify,Are there ipods to the right of him?,yes,no,0
+02310149,2328286,verify,Does the umbrella have white color?,yes,no,0
+02310131,2328286,choose,Is the man to the right or to the left of the umbrella in the middle?,left,right,0
+12950282,2328460,query,Which color is the skirt?,blue,white,0
+12950226,2328460,verify,Are there any cats?,no,yes,0
+031054135,2329177,query,Which kind of furniture is wooden?,table,chair,0
+031054336,2329177,verify,Is the grass behind an elephant?,no,no,1
+07889197,2329334,query,Who is wearing a shirt?,man,man,1
+07889258,2329334,query,Which color is the shirt?,blue,white,0
+06503548,2329386,query,Which kind of vehicle is white?,truck,car,0
+06503483,2329386,verify,Does the vehicle that is to the left of the truck look red?,yes,yes,1
+14311436,2329435,query,What kind of furniture is to the right of the toothbrush?,cabinet,chair,0
+14311531,2329435,query,What's on the wall?,painting,shirt,0
+05193084,2329968,verify,Are there mushrooms in the pizza on the plate?,yes,no,0
+05193059,2329968,verify,Do the mushrooms to the right of the plate have white color?,no,no,1
+01392048,2330143,verify,Is the man to the left of a horse?,yes,yes,1
+01392031,2330143,choose,Is the black horse to the left or to the right of the man on the farm?,right,right,1
+00168044,2330193,choose,"In which part of the picture is the pedestrian, the bottom or the top?",bottom,bottom,1
+09564176,2330209,verify,Does the man in the field wear shorts?,yes,no,0
+09564144,2330209,query,On which side of the photo is the man?,left,right,0
+13571699,2330230,logical,Are there both women and men in the image?,yes,no,0
+13571726,2330230,query,Who is wearing the dress?,woman,man,0
+12500416,2330307,query,What is the color of the bird?,black,blue,0
+12500407,2330307,query,What is the black animal?,bird,chair,0
+04416401,2330551,query,On which side of the photo is the tractor?,right,right,1
+04416427,2330551,query,Where is the tractor?,field,yes,0
+15225216,2330610,query,Who is wearing an undershirt?,woman,man,0
+15225219,2330610,verify,Is the woman wearing a skirt?,no,yes,0
+02546427,2331076,query,What article of clothing is not red?,glove,shirt,0
+02546389,2331076,compare,Do the glove and the jacket have a different colors?,yes,yes,1
+13906324,2331512,query,What's the boy using?,skateboard,shirt,0
+13906299,2331512,query,Who wears the cap?,boy,man,0
+10396563,2331948,verify,Is the man to the right of the horse the dog is leading?,yes,yes,1
+10396649,2331948,query,What kind of animal is pulling a cart?,horse,chair,0
+01697715,2332249,verify,Is the man to the left of the umbrella the person is to the left of?,no,no,1
+01697894,2332249,logical,Is there a white tennis racket or umbrella?,yes,no,0
+13900431,2332260,verify,Is the flag on the left of the image?,yes,yes,1
+13900492,2332260,verify,Is there a bus that is white?,no,yes,0
+16662470,2332436,verify,Do you see buns on the pan?,yes,no,0
+16662465,2332436,verify,Is there any pizza on the pan?,no,no,1
+1455776,2332452,verify,Is the gray bus to the right of the vehicle on the right?,no,no,1
+1455793,2332452,query,What is the vehicle to the left of the vehicle on the right called?,bus,bus,1
+05930577,2332462,choose,Is the table to the left of the drawer yellow or black?,yellow,white,0
+05930518,2332462,verify,Does the shirt look black?,no,yes,0
+101041076,2332916,query,Which side of the picture is the car on?,left,left,1
+101041055,2332916,query,Where was the image taken?,road,street,0
+03814914,2333619,query,Which kind of watercraft is on top of the vehicle?,canoe,long,0
+03814911,2333619,query,What's located on top of the vehicle?,canoe,shirt,0
+15509648,2333813,verify,Are there any kites?,no,no,1
+15509673,2333813,query,The boy to the left of the flag is running where?,beach,jacket,0
+04443855,2333915,verify,Is the onion in the bottom of the image?,no,yes,0
+04443860,2333915,logical,Are there any vegetables or pizzas that are sitting?,yes,yes,1
+15260562,2333995,query,Who is wearing a shirt?,passenger,man,0
+15260613,2333995,logical,Are there any doors or cars that are blue?,yes,yes,1
+01738767,2334150,compare,Are both the people female?,yes,yes,1
+01738810,2334150,query,What is the woman to the left of the purse wearing?,coat,shirt,0
+04644919,2334348,query,What is the name of the device to the right of the device that looks gray?,keyboard,chair,0
+04644859,2334348,query,What is the device that is to the left of the laptop computer?,remote control,chair,0
+01163001,2334673,query,What is the vegetable on the pizza?,spinach,hot dog,0
+01163059,2334673,query,What type of vegetable do you think is on the food above the plate?,spinach,hot dog,0
+09344442,2334795,query,On which side of the photo is the purse?,right,right,1
+09344542,2334795,query,What is the man to the right of the woman wearing?,pants,shirt,0
+011003942,2335199,query,What is the vehicle to the left of the drawer in the middle of the image called?,train,bus,0
+011003878,2335199,query,Which side of the photo is the computer on?,right,left,0
+03907062,2335604,query,Who is wearing glasses?,woman,man,0
+03907068,2335604,query,What does the woman that to the right of the cone hold?,brush,shirt,0
+12283008,2335985,query,What device is the person holding?,tablet,chair,0
+12282955,2335985,logical,Is the pillow small and green?,yes,yes,1
+19535459,2336202,query,Who wears the swimsuit?,girl,man,0
+19535782,2336202,verify,Do you see any surfboards there?,no,no,1
+1378232,2336562,verify,Is it an indoors scene?,no,yes,0
+1378280,2336562,query,On which side is the white bike?,left,right,0
+14903529,2337735,verify,Is there a bird in this image?,yes,yes,1
+14903552,2337735,verify,Is there a black bird in this photograph?,yes,yes,1
+0429271,2338399,query,Who is wearing goggles?,woman,man,0
+0429149,2338399,compare,Does the hat have the same color as the ground?,yes,yes,1
+13298895,2338501,query,What color is the plate that the person is in front of?,white,brown,0
+13298855,2338501,query,Which side of the photo is the butter knife on?,left,right,0
+00927580,2338773,query,That giraffe is in front of what?,bush,long,0
+00927605,2338773,verify,Is the boot white?,yes,no,0
+151042706,2339466,choose,"Which type of furniture is that, a sofa or a dining table?",sofa,chair,0
+151042720,2339466,query,The pillow is on what?,sofa,laptop,0
+11109253,2339498,query,What animals are in the grass?,zebras,long,0
+11109259,2339498,query,Which kind of animal is on the grass?,zebras,chair,0
+00106317,2339651,logical,Is the fence blue and wooden?,yes,yes,1
+00106262,2339651,compare,Is the color of the dress different than the stone?,no,yes,0
+0426498,2339668,verify,Are there any people to the left of the bag that looks white?,no,no,1
+0426575,2339668,logical,Are there any white letters or numbers?,no,no,1
+04403541,2339824,verify,Is there a tie in this image that is purple?,no,yes,0
+04403517,2339824,query,How wide is the nose?,narrow,jacket,0
+06413772,2339847,verify,Are there speakers in front of the students that are to the right of the table?,no,no,1
+06413566,2339847,verify,Is the man wearing jeans?,no,no,1
+101001348,2339853,query,What vegetable is not baked?,olive,long,0
+101001385,2339853,verify,Is there broccoli to the left of the black olives?,yes,yes,1
+14900518,2339998,query,What's the man on?,bridge,jacket,0
+14900618,2339998,query,What is the vehicle to the left of the man cell phone called?,car,horse,0
+12900745,2340446,query,What kind of drink is to the left of the meat that the bone is in?,beer,table,0
+12900668,2340446,query,What is in the meat?,bone,hot dog,0
+13461937,2341361,query,What is the black cat sitting on top of?,chair,bed,0
+13461939,2341361,query,What is the cat sitting on top of?,chair,hot dog,0
+09693210,2341527,query,On which side is the brown food?,right,right,1
+09693081,2341527,query,What kind of baked good is on the brown table?,bread loaf,table,0
+16822728,2341637,query,What is the photo showing?,sidewalk,shirt,0
+16822983,2341637,choose,Is the sweater white or blue?,white,white,1
+14165853,2341698,query,What device is the person near the woman holding?,phone,shirt,0
+14165729,2341698,verify,Is the woman to the left of the people wearing a purse?,yes,no,0
+00715417,2341840,verify,Are there refrigerators to the right of the silver pot?,no,no,1
+00715193,2341840,choose,Is the chair to the right or to the left of the umbrella that is to the left of the rope?,left,right,0
+15617041,2342147,query,The lamp is in front of what?,tree,jacket,0
+15617098,2342147,query,What's he doing?,posing,jacket,0
+16719060,2342309,verify,Are the doughnuts in the bottom part of the picture?,no,yes,0
+16719073,2342309,verify,Are the donuts to the left of the trees on the right?,yes,yes,1
+041025118,2342323,query,Of what color is the flag?,yellow,white,0
+041025086,2342323,query,Which color are the pants?,pink,white,0
+14864920,2342529,query,On which side of the photo is the book?,left,right,0
+14865020,2342529,choose,"On which side of the image is the pillow, the left or the right?",right,right,1
+10983813,2342530,choose,Is the curtain to the left or to the right of the white toilet?,right,left,0
+10983755,2342530,query,Which kind of furniture is to the left of the curtain?,drawer,chair,0
+14387497,2342617,query,Which color is the SUV that is to the left of the taxi?,black,blue,0
+14387452,2342617,verify,Are the elephants to the left of a taxi?,yes,yes,1
+1370078,2342793,verify,Does the cabinet to the right of the computer mouse look white?,no,yes,0
+1370203,2342793,choose,"Which side is the keyboard on, the left or the right?",left,left,1
+08791530,2342992,query,What is the man to the right of the person wearing?,sneakers,shirt,0
+08791563,2342992,query,What is the color of the pants?,gray,black,0
+15160032,2343201,query,Which side of the photo is the blue chair on?,left,left,1
+15160048,2343201,query,What is in front of the piano made of wood?,chair,laptop,0
+061006816,2343256,verify,Is the fence made of metal?,no,no,1
+061006838,2343256,query,What vehicle is parked in the parking lot?,car,horse,0
+06689497,2343326,query,What is the item of furniture to the right of the controller in the middle called?,bookcase,chair,0
+06689277,2343326,query,Which kind of furniture is not white?,bookcase,chair,0
+17736454,2343545,query,On which side of the image is the paper towel?,left,left,1
+17736806,2343545,logical,Do you see both windows and doors in the picture?,yes,yes,1
+14570725,2343572,logical,Are there any white horses or lambs in this picture?,no,yes,0
+14570807,2343572,logical,Do you see any chimneys or fences?,yes,yes,1
+02708369,2343586,verify,Is the woman to the right of a train?,no,yes,0
+02708482,2343586,query,What vehicle is blue?,train,bus,0
+1351190,2343687,query,How big is the window?,small,man,0
+1351238,2343687,choose,Is the horse to the right or to the left of the sheep?,left,left,1
+16901444,2343787,query,What is the animal that is to the right of the fence called?,giraffe,bed,0
+16901454,2343787,query,What is the animal that is walking on the ground?,giraffe,bed,0
+00958118,2343793,query,On which side of the image is the garbage can?,left,left,1
+00958278,2343793,query,What kind of furniture is the desk behind of?,chair,chair,1
+16801656,2343823,logical,Is the zebra's mane long and black?,no,no,1
+16801731,2343823,query,What is the color of the grass?,brown,blue,0
+03820897,2343972,verify,Is the trash can to the left of a chair?,no,yes,0
+03820877,2343972,query,What do you think is in front of the open building?,trash can,grass,0
+171017786,2344162,verify,Do you see any cups to the left of the monitor?,yes,yes,1
+171017715,2344162,query,What is the animal to the right of the calf?,spider,chair,0
+13766586,2344346,query,What device is to the right of the keyboard?,computer mouse,chair,0
+13766601,2344346,query,Which kind of device is to the left of the tower?,computer mouse,chair,0
+1545607,2344404,query,On which side is the batter?,right,left,0
+1545464,2344404,query,Which side is the umpire on?,left,left,1
+16818053,2344561,query,Which color is the ring?,blue,blue,1
+16818049,2344561,logical,Are there any tennis balls or grinders?,no,yes,0
+07539140,2344704,query,What's located on top of the building?,pole,grass,0
+07539139,2344704,query,What is located on top of the building in the image?,pole,grass,0
+10980191,2345081,query,What do you think is in the pot?,tree,large,0
+10980027,2345081,query,Who is wearing the jacket?,woman,man,0
+061039733,2345093,verify,Is the pot to the left of a paper towel?,yes,no,0
+061039792,2345093,verify,Is the paper towel on the left side?,yes,no,0
+12589636,2345800,logical,Are there any glasses or fences?,yes,yes,1
+12589769,2345800,choose,Does the window of the microwave look orange or gray?,gray,brown,0
+16719794,2346089,query,Who is wearing the pants?,man,large,0
+16719797,2346089,verify,Is the man to the right of the bag wearing glasses?,no,no,1
+1871653,2346146,verify,Does the seagull look black?,no,no,1
+1871741,2346146,verify,Is the ship on the right side?,yes,no,0
+03852249,2346223,query,What is in the jar to the right of the bull?,ice,shirt,0
+03852283,2346223,query,What type of fruit is below the ice in the jar?,strawberries,shirt,0
+01550533,2346600,verify,Are there fruits to the left of the oranges in the market?,yes,yes,1
+01550448,2346600,query,Which side of the image are the onions on?,right,left,0
+19118002,2347171,query,That ground is covered by what?,gravel,no,0
+19118003,2347171,query,What is the ground covered by?,gravel,street,0
+05558158,2347380,logical,Do you see either any silver DVD player or laptop?,no,no,1
+05558171,2347380,query,What kind of device is in front of the person?,laptop,chair,0
+02596053,2347500,query,On which side of the photo is the device?,right,left,0
+02596096,2347500,query,Which side is the man on?,right,left,0
+18641036,2347772,query,On which side of the image are the brown bears?,left,right,0
+18641051,2347772,query,What are the animals in the water?,bears,hat,0
+0878184,2347819,query,What item of furniture is it?,sofa,horse,0
+0878133,2347819,choose,"What type of device is the woman using, a phone or a hair dryer?",hair dryer,shirt,0
+00982375,2348072,query,What animal is on the carriage?,horse,chair,0
+00982279,2348072,logical,Do you see any bees or eagles?,no,no,1
+07949289,2348437,verify,Is the metal trash can under the sink below the mirror?,yes,yes,1
+07949280,2348437,choose,Is the metal trash can to the left or to the right of the white thing near the shower curtain?,left,right,0
+08529419,2348614,query,Of which color is the boat made of plastic?,gray,blue,0
+08529460,2348614,query,How big is the rope on the right of the photo?,small,large,0
+04527940,2349159,query,What is the chair made of?,metal,shirt,0
+04528210,2349159,choose,Does the book look closed or open?,open,yes,0
+10770993,2349513,verify,Does the black animal stand on the black and white picture?,yes,no,0
+10770879,2349513,verify,Is there any horse in the picture?,no,no,1
+13695858,2349636,query,What is covered by the branches?,sky,long,0
+13695860,2349636,query,What is the sky covered by?,branches,long,0
+06455584,2349792,choose,Is the metal appliance to the left or to the right of the drawer that is in the bottom part?,left,right,0
+06455408,2349792,verify,Is there any pot to the left of the white cabinets?,yes,yes,1
+04784973,2350329,choose,Is that a knife or a spoon?,knife,long,0
+04784950,2350329,query,What vegetable is on the counter?,tomato,hot dog,0
+15631785,2350442,logical,Does the fruit that looks orange look round and bright?,yes,yes,1
+15631739,2350442,choose,"In which part is the fruit, the top or the bottom?",top,bottom,0
+07392903,2350772,verify,Do you see any men to the right of the wine bottle that is in the middle?,no,yes,0
+07393424,2350772,verify,Do you see any can to the right of the woman on the left side?,no,yes,0
+10989384,2351164,logical,Are there both doors and windows in this image?,yes,no,0
+10989524,2351164,logical,Are there both windows and doors in the picture?,yes,no,0
+07564619,2351241,verify,Is there an onion to the left of the parsley on the right side of the photo?,yes,yes,1
+07564779,2351241,query,What is the vegetable to the left of the parsley that is on the right called?,pepper,hot dog,0
+15450491,2351395,query,On which side of the image are the knives?,right,right,1
+15450232,2351395,verify,Is there any can in this image?,yes,yes,1
+1384969,2351927,verify,Does the round apple look red?,yes,yes,1
+1385026,2351927,logical,Do you see plates or bottles that are not green?,no,yes,0
+136588,2352065,verify,Is it outdoors?,no,yes,0
+136635,2352065,query,What is the device that is on the yellow wall?,television,chair,0
+061014456,2352216,query,What color is that cap?,black,black,1
+061014489,2352216,query,Who is wearing a shirt?,umpire,man,0
+10253931,2352650,verify,Does the door look open?,yes,yes,1
+10253848,2352650,query,What is the fruit on?,table,chair,0
+05888747,2352941,query,What is the cooking utensil to the right of the cheese in this scene called?,spatula,hot dog,0
+05889009,2352941,query,What kind of cooking utensil is to the left of the cheese?,spatula,hot dog,0
+05888235,2352943,logical,Do you see either helmets or bicycles that are white?,yes,no,0
+05888667,2352943,verify,Are there any women to the left of the empty bench?,no,no,1
+15409206,2353015,query,What bag is to the right of the bag that is to the right of the umbrella?,backpack,street,0
+15409257,2353015,logical,Are there blue cars or backpacks in the photograph?,yes,yes,1
+09240811,2353102,verify,Does this airplane have blue color?,no,no,1
+09240746,2353102,query,Where is the man standing on?,runway,hat,0
+16421116,2353387,choose,Is the window closed or open?,open,long,0
+16421123,2353387,query,What is in front of the window that is not unopened?,sink,table,0
+11279851,2353674,query,Which place is it?,zoo,long,0
+11279901,2353674,query,The giraffe's tail is what length?,long,long,1
+07338568,2353720,verify,Do you see girls to the left of the horse on the left?,no,yes,0
+07338621,2353720,query,What are the trees growing on?,hillside,grass,0
+07377696,2353722,logical,Is there either a fence or an elephant in the picture?,no,yes,0
+07377842,2353722,query,What piece of furniture is to the right of the utensil in the middle of the photo?,chair,chair,1
+10306560,2353848,verify,Is there a zebra on the grass?,no,yes,0
+10306538,2353848,verify,Are there cows next to the small gate?,yes,yes,1
+05454720,2354146,query,What's in front of the tower?,bushes,long,0
+05454631,2354146,logical,Is there a short window or fence?,yes,yes,1
+18413087,2354399,query,What is the drink inside the plastic cup?,coffee,hot dog,0
+18413103,2354399,query,What type of food is in the container made of cardboard?,chocolate,hot dog,0
+06254158,2354550,query,What is the device that is below the television on the wall?,dvd player,laptop,0
+06254242,2354550,query,What kind of furniture is colorful?,couch,chair,0
+02655519,2354629,query,What is the color of the shirt?,red,black,0
+02655301,2354629,choose,Is the woman to the left or to the right of the man?,right,left,0
+11553036,2354829,query,Who is wearing a shoe?,boy,man,0
+11553017,2354829,query,Which type of material is that necktie made of?,leather,jacket,0
+03223386,2355138,query,What is on the table?,desk lamp,shirt,0
+03223378,2355138,query,What is on the dresser the pillow is to the left of?,desk lamp,laptop,0
+16947877,2355228,choose,"Which material makes up the fence, wood or iron?",wood,long,0
+16947832,2355228,logical,Are there fences or strollers?,yes,yes,1
+08428550,2355438,verify,Is the towel on the left?,yes,no,0
+08428459,2355438,compare,Is the color of the brush the same as that of the flower?,no,no,1
+14192689,2355736,query,Who is in front of the gray fence?,boy,man,0
+14192516,2355736,query,What kind of vehicle is parked behind the fence?,cars,chair,0
+04997097,2355813,verify,Do the leaves on the ground look wet?,no,no,1
+04997200,2355813,verify,Does the fence look white?,no,no,1
+13199387,2355866,query,What's the train on?,bridge,shirt,0
+13199447,2355866,verify,Is the ladder in the bottom of the photo?,yes,yes,1
+02698319,2356089,verify,Are there any plates to the right of the blue container?,no,yes,0
+02698639,2356089,query,How is the fruit above the orange vegetables called?,melon,hot dog,0
+05580776,2356290,verify,Is there a chair by the end table?,yes,yes,1
+05580323,2356290,query,What piece of furniture is to the left of the coffee table?,chair,chair,1
+14424133,2356527,query,What does the polar bear lie on?,grass,grass,1
+14424166,2356527,query,What color is the fur?,white,black,0
+13112882,2356577,query,Who is in front of the wall?,woman,man,0
+13112875,2356577,query,Who is wearing shorts?,woman,man,0
+13339526,2356833,query,Which kind of instrument is it?,guitar,laptop,0
+13339681,2356833,verify,Is there any pillow to the left of the person on the right?,yes,yes,1
+06790577,2357448,query,What is the white clothing item called?,jacket,shirt,0
+06790625,2357448,query,What is the device that the lady that is standing is holding?,camera,shirt,0
+1988711,2357988,verify,Is she smiling at a dog?,no,shirt,0
+1988601,2357988,query,What is in front of the wall?,couch,shirt,0
+13719571,2358007,query,What size is the cow on the left side?,small,large,0
+13719561,2358007,logical,Do you see cows or animals that are small?,yes,yes,1
+09740878,2358011,query,Which kind of furniture is full?,drawer,bed,0
+09740654,2358011,verify,Is there a spoon that is made of wood?,no,yes,0
+08176285,2358252,query,Who is under the large umbrella?,people,man,0
+08176496,2358252,query,On which side of the picture is the white bucket?,right,right,1
+02639750,2358464,query,What is inside the cup in the top of the image?,spoon,hot dog,0
+02639668,2358464,query,Which kind of vegetable does the plate contain?,potato,long,0
+17507436,2358845,verify,Are there bowls to the left of the bananas that are in the middle of the photo?,no,yes,0
+17507416,2358845,query,What is the fruit to the right of the fruit that is on the left called?,orange,laptop,0
+16791711,2359040,query,What color do you think are the tiles?,gray,black,0
+16791623,2359040,query,What is the toilet made of?,plastic,chair,0
+04860528,2359192,choose,Is the boy to the right or to the left of the white napkin?,left,left,1
+04860348,2359192,query,Which kind of clothing is black?,shirt,shirt,1
+12252379,2359418,choose,Is the white jacket made of jeans or leather?,leather,hat,0
+12252096,2359418,query,Which venue is this?,restroom,shirt,0
+14891303,2359763,query,What color are the trees that are not little?,brown,blue,0
+14891312,2359763,logical,Do you see both a stop sign and a fence there?,no,no,1
+1234989,2359816,choose,Is he in front or behind the water the bench is beside of?,behind,man,0
+1234966,2359816,verify,Is this backpack to the left of a girl?,no,yes,0
+03739128,2359844,query,Which kind of furniture is right of the drawers?,shelves,chair,0
+03738862,2359844,choose,Is the lamp to the right or to the left of the pot?,right,left,0
+16862661,2359953,query,What is the man on?,surfboard,shirt,0
+16862624,2359953,verify,Does the person on the surf board appear to be sitting?,no,yes,0
+15689945,2359989,choose,"Which kind of clothing is not pink, the hat or the coat?",hat,jacket,0
+15689784,2359989,query,On which side is the book?,right,right,1
+071003251,2360067,query,Who is wearing the helmet?,girl,man,0
+071003253,2360067,verify,Is the happy person wearing a helmet?,yes,no,0
+06224169,2360401,query,Which kind of device is the wall behind of?,laptop,chair,0
+06224571,2360401,query,What is the device to the right of the container that the utensils are in?,keyboard,bed,0
+1463548,2360429,verify,Does the animal that is to the right of the umbrella seem to be off?,no,yes,0
+1463624,2360429,logical,Are there any pots or dish drainers in the image?,no,yes,0
+05936994,2360451,verify,Are there any rackets?,yes,no,0
+05936954,2360451,query,Who wears shorts?,player,man,0
+10464417,2360651,choose,"In which part is the tent, the top or the bottom?",top,top,1
+10464178,2360651,verify,Is there an airplane on the ground?,no,no,1
+08492422,2360778,verify,Is the man to the left of a boy?,no,no,1
+08492319,2360778,query,What item of furniture is to the right of the man on the left side of the photo?,shelf,chair,0
+14908142,2360903,query,What shape does the white container have?,rectangular,hot dog,0
+14908071,2360903,query,The table is of what color?,brown,black,0
+0120454,2361143,query,What does the person hold?,umbrella,street,0
+0120423,2361143,logical,Do you see cars or umbrellas that are black?,yes,yes,1
+10956775,2361328,choose,"Where is the box, in the top or in the bottom of the picture?",top,top,1
+10956874,2361328,query,What is this cat on?,chair,metal,0
+19218254,2361626,query,On which side of the photo is the mushroom?,left,left,1
+19218134,2361626,query,What food is the apple in?,salad,hot dog,0
+04250781,2361804,verify,Do you see any men to the left of the person with the dress?,yes,yes,1
+04250797,2361804,query,What bag is the person to the right of the man carrying?,handbag,hat,0
+09447766,2361870,query,Which place is it?,forest,grass,0
+09447815,2361870,query,Which color does the grass have?,green,gray,0
+03133589,2362021,verify,Is the man to the right of the bench wearing glasses?,no,yes,0
+03133577,2362021,logical,Do you see any baseballs or helmets there?,no,yes,0
+15350478,2362213,query,Which kind of vehicle is the cat sitting in?,car,chair,0
+15350477,2362213,query,What is the vehicle that the cat is sitting in?,car,chair,0
+06923987,2362397,compare,Are these animals of different species?,yes,yes,1
+06924057,2362397,choose,Is the giraffe to the left or to the right of the zebra on the right?,left,left,1
+12608770,2362419,verify,Is the player on the right of the image?,no,no,1
+12608701,2362419,query,Who is looking down?,men,man,0
+16733063,2362986,query,On which side of the image is the metal lamp?,left,left,1
+16733092,2362986,logical,Do you see blankets or pillows?,yes,no,0
+021056816,2363025,verify,Do you think that belt is brown?,yes,yes,1
+021056882,2363025,verify,Is the shirt long?,yes,yes,1
+1845564,2363144,query,Where are the zebras that are not old lying?,field,street,0
+1845557,2363144,verify,Are there zebras in the field?,yes,no,0
+05111215,2363283,compare,Do the jacket and the coat have the same color?,yes,no,0
+05111425,2363283,verify,Is the person to the right of the man wearing a helmet?,no,no,1
+17285044,2363412,query,What is the man wearing?,gloves,jacket,0
+17285046,2363412,verify,Is the man to the left of the people wearing shorts?,no,no,1
+1732521,2363417,choose,Is the white sand smooth or rough?,smooth,large,0
+1732617,2363417,verify,Is there a surfboard on the white sand?,no,no,1
+15582099,2363444,query,What fruit is to the left of the cream?,strawberry,chair,0
+15582240,2363444,verify,Are there donuts in this photo?,no,no,1
+15894276,2363673,query,What kind of animal is standing?,seagull,chair,0
+15894150,2363673,compare,Are these animals of different species?,yes,yes,1
+1527244,2363853,verify,Is there a bus in this image?,yes,no,0
+1527800,2363853,verify,Do you see people to the right of the bicycle that is on the front of the bus?,no,no,1
+04580030,2363904,verify,Are there pine trees to the right of the person that is wearing pants?,yes,yes,1
+04579993,2363904,choose,"Which color are the boots, orange or white?",orange,white,0
+051025607,2363959,query,Who is waiting?,player,man,0
+051025559,2363959,choose,Is the catcher to the left or to the right of the batter?,left,right,0
+0778742,2364258,logical,Are there both women and babies in the image?,yes,no,0
+0778813,2364258,verify,Is the woman on the right side of the picture?,yes,no,0
+08267042,2364471,query,What is that clock on?,tower,hot dog,0
+08267041,2364471,choose,Is the clock on the tower round or square?,square,bottom,0
+08267442,2364476,query,What color is the faucet that is on the right of the picture?,silver,brown,0
+08267398,2364476,verify,Is the bag brown?,yes,yes,1
+00648940,2364795,query,The person is wearing what?,helmet,shirt,0
+00648808,2364795,verify,Is the metal fence to the left of the animal the person is riding?,yes,yes,1
+141012423,2364911,choose,Is the freezer to the right or to the left of the cabinets that are to the left of the shelves?,left,right,0
+141012303,2364911,verify,Is the doll on the right?,yes,no,0
+04679168,2365189,query,What color is the device that is not turned off?,black,black,1
+04679255,2365189,verify,Is the lamp on the table made of glass?,no,no,1
+12617551,2365195,query,What color is the bird?,white,blue,0
+12617543,2365195,choose,"What is the white bird on the ground doing, sitting or standing?",standing,grass,0
+06674763,2365213,choose,Is the bookshelf to the left of the vase empty or full?,full,grass,0
+06674766,2365213,query,What item of furniture is to the left of the cabinet?,bookshelf,bed,0
+181024197,2365382,query,What is the brush on?,counter,shirt,0
+181024242,2365382,verify,Is the girl holding an umbrella?,no,yes,0
+13944593,2365495,verify,Do you see a boat to the right of the flag the man is to the left of?,no,no,1
+13944613,2365495,choose,Is the man to the right or to the left of the flag the bike is to the right of?,left,right,0
+14740003,2365512,logical,Are there any black backpacks or purses in the image?,yes,no,0
+14739893,2365512,verify,Do you see any purses that are black?,yes,no,0
+178865,2365562,query,What is the cake stand made of?,glass,shirt,0
+178815,2365562,verify,Is the knife black?,no,no,1
+18531376,2365794,verify,Are there bottles under the lamp?,yes,no,0
+18531527,2365794,query,What the wood item of furniture is called?,bed,chair,0
+171025860,2365974,query,Who wears the shoes?,lady,large,0
+171025891,2365974,query,Which side is the apartment on?,left,left,1
+09618171,2365993,choose,Is the bag on the floor brown or white?,brown,black,0
+09617907,2365993,verify,Is it an outdoors scene?,no,yes,0
+0960163,2366130,query,What is on the cake on the left side of the image?,candle holder,table,0
+0960159,2366130,choose,Is the metal spoon to the left or to the right of the cake the candles are on?,right,right,1
+0647622,2366268,choose,Is the old train to the left or to the right of the person that wears a coat?,left,left,1
+0647600,2366268,query,What is the color of the train that is not new?,gray,blue,0
+14694254,2366506,query,What's the trash can made of?,plastic,laptop,0
+14694248,2366506,query,On which side of the picture is the plastic trash can?,left,left,1
+11615420,2366513,logical,Are there either tents or surfboards that are blue?,yes,yes,1
+11615273,2366513,query,Who is standing near the man in the center of the picture?,people,man,0
+18682515,2366531,query,Who is wearing the shoes?,boy,man,0
+18682701,2366531,query,What is the bald person looking at?,cell phone,jacket,0
+16686277,2366569,query,What color is the bag that the person is holding?,gray,blue,0
+16686036,2366569,choose,Is the silver car to the left or to the right of the bag the person is holding?,right,right,1
+05273063,2366586,verify,Is the bench on the left?,no,yes,0
+05272444,2366586,query,What is the name of the device that is the same color as the tablecloth?,laptop,chair,0
+02576255,2366638,query,Who is wearing the wetsuit?,people,man,0
+02576238,2366638,query,What are the people to the left of the woman standing on?,surfboard,shirt,0
+1925448,2366868,query,What color is the round field?,brown,blue,0
+1925410,2366868,choose,Is this a soccer or baseball player?,baseball,shirt,0
+17829202,2366978,query,On which side is the child?,right,left,0
+17829271,2366978,verify,Is the blanket gold?,no,yes,0
+18224763,2367190,compare,Do the rug and the window have the same color?,yes,no,0
+18224775,2367190,verify,Does the rug to the right of the freezer look white?,yes,no,0
+071034615,2367200,logical,Do you see any black hats or fences?,yes,yes,1
+071034636,2367200,query,On which side of the photo is the boy?,right,right,1
+01226184,2367370,verify,Is the animal brown?,no,yes,0
+01226162,2367370,query,Which place is it?,pavement,long,0
+181056012,2367436,logical,Is there a phone or a lamp that is white?,yes,no,0
+181056066,2367436,query,What device is to the right of the pillows?,phone,chair,0
+15477117,2367853,logical,Are there either any wine glasses or beer mugs in the picture?,no,yes,0
+15477001,2367853,verify,Is the mother to the right of the food in the center of the image?,yes,yes,1
+10432706,2367894,query,What is on the white wall?,mirror,table,0
+10432733,2367894,verify,Are the curtains orange?,no,yes,0
+09270865,2367964,logical,Do you see either any flatbreads or cookies?,no,yes,0
+09270638,2367964,query,Which side of the image is the orange on?,right,right,1
+08578820,2368010,logical,Are there either any shelves or laptops?,no,no,1
+08578838,2368010,query,What is the newspaper on?,door,table,0
+09838077,2368124,query,What is this airplane in front of?,building,grass,0
+09838064,2368124,verify,Are there trucks below the sky?,no,yes,0
+0770889,2368165,query,What animal is to the right of the boy?,dog,horse,0
+0770986,2368165,choose,Is the boy to the right or to the left of the bicycle that looks black?,left,left,1
+09720941,2368297,query,Which kind of furniture is wooden?,bookshelf,chair,0
+09720940,2368297,query,What is the piece of furniture that is wooden?,bookshelf,chair,0
+19257641,2368356,query,On which side is the SUV?,left,right,0
+19257656,2368356,choose,Is the SUV to the right or to the left of the red car?,left,right,0
+0611632,2368390,logical,Is the drawer both wooden and white?,yes,no,0
+0611640,2368390,query,What is the piece of furniture that is lying on the sidewalk?,drawer,chair,0
+17288264,2368685,verify,Does the ski to the left of the other ski seem to be red?,yes,yes,1
+17288307,2368685,choose,Does the man's hair look brown or blond?,blond,man,0
+10611225,2368747,query,Where is the bench?,courtyard,street,0
+10611207,2368747,choose,"In which part of the image is the clock, the top or the bottom?",top,bottom,0
+18592719,2368877,choose,Is the green umbrella in the top or in the bottom part?,top,top,1
+18592728,2368877,choose,Is the green umbrella to the right or to the left of the bag on the right side of the picture?,left,left,1
+14576742,2369425,compare,Is the label the same color as the daisy?,yes,no,0
+14576943,2369425,query,The cupcake is on what?,tablecloth,table,0
+02867544,2369526,query,Who is wearing the flip flops?,people,large,0
+02867569,2369526,verify,Is the white tree in front of the elephant the man is riding?,no,yes,0
+0784577,2369561,verify,Are the cars on the right side?,yes,no,0
+0784608,2369561,verify,Are there pedestrians on the side walk?,yes,no,0
+1127814,2369570,choose,Is the bridge made of iron or concrete?,concrete,street,0
+1127840,2369570,choose,"Where in the image is the goat, in the bottom or in the top?",top,bottom,0
+1344636,2369626,query,What is the woman wearing?,jacket,shirt,0
+1344629,2369626,query,Which side of the photo is the woman on?,left,left,1
+09121061,2369630,verify,Do you see players to the left of the bench?,yes,no,0
+09120994,2369630,verify,Are there players to the left of the catcher?,no,no,1
+09120253,2369637,query,What do you think is in front of the post made of metal?,sign,large,0
+09120273,2369637,verify,Are the green pine trees on the right side?,no,left,0
+14588085,2369739,logical,Are there either any flags or clocks that are gold?,yes,yes,1
+14587994,2369739,query,What is the statue on?,pole,grass,0
+08125366,2369744,query,Which side is the large vehicle on?,left,right,0
+08125367,2369744,logical,Is the bus both large and white?,yes,yes,1
+061010794,2369768,query,What type of furniture is to the left of the dining table behind the pole?,chairs,chair,0
+061010624,2369768,query,What kind of furniture is empty?,chair,chair,1
+06395890,2369805,query,What animal is it?,giraffe,bed,0
+06395877,2369805,query,What color do you think the sauce is?,pink,brown,0
+07165059,2369857,verify,Is the dark blue car on the right side?,yes,yes,1
+07164970,2369857,verify,Are there any fire hydrants to the left of the train engine?,no,yes,0
+00147813,2370226,query,What is the color of the shirt the girl is wearing?,white,white,1
+00147673,2370226,verify,Are there any girls to the right of the man that is to the right of the people?,yes,no,0
+19613253,2370550,query,Which side is the bag on?,right,right,1
+19613350,2370550,query,On which side is the orange cone?,left,right,0
+04942409,2370898,logical,Are there red pots or kettles?,no,no,1
+04942444,2370898,choose,Is the kettle to the right or to the left of the appliance that is not little?,left,right,0
+00222370,2370909,query,What is the side walk made of?,concrete,car,0
+00222477,2370909,choose,Is the red bus to the right or to the left of the fence?,right,right,1
+0868825,2370924,logical,Are there both a door and a window in the image?,yes,yes,1
+0868780,2370924,logical,Are there both a door and a window in the picture?,yes,yes,1
+0869415,2370926,verify,Is the skirt red?,no,yes,0
+0869315,2370926,query,Which company is the shirt from?,adidas,shirt,0
+11573798,2371219,query,What is under the plate the flowers are on?,tablecloth,long,0
+11573828,2371219,query,Which kind of food is on the pie?,almonds,hot dog,0
+09885053,2371223,query,Where is the man skating on?,floor,skateboard,0
+09885083,2371223,query,On which side is the woman?,right,right,1
+0459702,2371278,logical,Are there green bikes or skateboards?,no,yes,0
+0459723,2371278,query,Where is the skateboard?,grass,jacket,0
+0459547,2371279,query,Which color is the wide television?,black,black,1
+0459189,2371279,compare,Is the paper the same color as the cap?,yes,yes,1
+02315240,2371504,choose,Is the flower black or pink?,pink,brown,0
+02315163,2371504,query,What is that plate on?,mat,hot dog,0
+03778327,2371555,query,Which color do you think the stuffed bear that is not little is?,white,brown,0
+03778320,2371555,logical,Is the stuffed bear that is standing white and small?,no,no,1
+05749290,2371802,verify,Is the man to the left of the person wearing shorts?,no,no,1
+05749283,2371802,verify,Is the man to the left of the person holding a racket?,no,no,1
+04938739,2372032,verify,Is he on a horse?,no,no,1
+04938741,2372032,query,Who wears the jeans?,boy,man,0
+13539352,2372430,query,Who is holding the racket that looks red and white?,boy,man,0
+13539237,2372430,choose,"Which color is the tape, black or blue?",black,white,0
+00362255,2372454,verify,Is it an outdoors scene?,yes,yes,1
+00362289,2372454,query,Which kind of furniture is on the dock?,chair,chair,1
+07257238,2372539,choose,"What fruit is the lady to the left of the man holding, a banana or an orange?",orange,shirt,0
+07257235,2372539,query,What is the lady to the left of the man holding?,orange,shirt,0
+14618449,2372563,query,On which side is the shelf?,left,left,1
+14618368,2372563,logical,Are there any plates or cups that are made of paper?,no,no,1
+09229758,2372693,query,The man rides what?,bike,shirt,0
+09229776,2372693,query,What is the vehicle to the left of the bicycle?,car,car,1
+07408969,2372885,query,Which place is it?,train station,street,0
+07408970,2372885,verify,Is the picture showing the train station?,yes,yes,1
+05672549,2373095,query,What is the name of the drink to the right of the plate?,beer,shirt,0
+05672388,2373095,verify,Are there any mushrooms to the left of the cheese?,no,yes,0
+09427070,2373966,query,What is in front of the sink?,mirror,hot dog,0
+09427149,2373966,query,What is in front of the bottle that is made of glass?,glass,table,0
+19191777,2374131,query,How is the device that is to the right of the computer called?,phone,chair,0
+19191688,2374131,query,What is on the chair?,jacket,table,0
+11242494,2374187,query,What cooking utensil is to the left of the pot?,pan,table,0
+11242693,2374187,verify,Are there any black blenders?,no,no,1
+0719297,2374237,logical,Is there either a hippo or a horse in this photo?,yes,yes,1
+0719266,2374237,logical,Are there any white horses or zebras?,yes,yes,1
+06970686,2374309,query,Which side of the photo is the white chair on?,left,left,1
+06970646,2374309,query,On which side of the photo is the plate?,right,left,0
+03795208,2374412,query,What color is the truck?,blue,blue,1
+03795179,2374412,verify,Do you see any palm trees to the right of the bus that the people are beside of?,yes,no,0
+14494849,2374540,compare,"Which seems to be older, the boy or the woman?",woman,hot dog,0
+14495254,2374540,query,What is the color of the shirt the woman is wearing?,black,black,1
+02962619,2374561,verify,Does the lady's hair look brown?,no,yes,0
+02962563,2374561,verify,Is the lady on the left?,yes,yes,1
+15793187,2374704,query,Which side of the picture are the French fries on?,left,right,0
+15792843,2374704,compare,"Which is less healthy, the lettuce or the fries?",fries,long,0
+191024178,2374714,query,What is the man to the right of the bag wearing?,cap,metal,0
+191024442,2374714,verify,Do you see any people to the left of the man that is carrying a bag?,no,yes,0
+03340951,2374901,verify,Is there a kite on the ground?,yes,no,0
+03340970,2374901,logical,Is there any kite or toy in this image?,yes,no,0
+187436,2374944,query,On which side is the fence?,left,left,1
+187398,2374944,choose,Is the tennis racket in the bottom or in the top part of the image?,top,top,1
+17828007,2374997,logical,Is there a zebra or a giraffe in this picture?,yes,yes,1
+17827914,2374997,verify,Does the sky look cloudy?,no,yes,0
+17823747,2375029,compare,Does the belt have a different color than the chair?,yes,no,0
+17823771,2375029,logical,Is there a plate or a bottle in this image?,no,no,1
+06592281,2375271,query,The fans are watching what?,game,long,0
+06592274,2375271,choose,Is the tennis player to the right or to the left of the person with the hat?,left,right,0
+18167255,2375415,query,What is the meat on top of the plate that is to the left of the napkin called?,chicken,hot dog,0
+18167214,2375415,query,What food is to the left of the knife?,salad,hot dog,0
+01876694,2375586,choose,Is the brown vegetable in the top or in the bottom of the photo?,top,bottom,0
+01876781,2375586,choose,"What animal is the mustard on, a kitten or a dog?",dog,bed,0
+10816769,2375742,query,The building is in front of what?,tree,long,0
+10816746,2375742,query,What vehicles are to the right of the truck?,cars,hot dog,0
+161013414,2376039,choose,"In which part of the picture is the umbrella, the bottom or the top?",top,top,1
+161013372,2376039,verify,Is the person carrying a snowboard?,no,no,1
+18528855,2376358,query,What place was the photo taken at?,ocean,hat,0
+18528967,2376358,query,The man is on what?,surfboard,shirt,0
+19992497,2376382,query,What is on the lamp?,cord,table,0
+19992637,2376382,choose,Is the white bedspread to the right or to the left of the table above the basket?,right,right,1
+03571728,2376399,query,Which device is that?,keyboard,laptop,0
+03571727,2376399,query,What device is it?,keyboard,chair,0
+091044147,2376493,query,What animal is in front of the trees?,bears,bed,0
+091044036,2376493,choose,"What animals are the trees behind of, bears or giraffes?",bears,long,0
+02391003,2376507,query,How large is the animal that is lying in the grass?,huge,large,0
+02391017,2376507,logical,Is the sheep little and brown?,no,yes,0
+01152342,2376542,query,What is the vegetable on the large plate?,lemon,hot dog,0
+01152308,2376542,query,What is the fruit that is on the large plate?,orange,table,0
+1054763,2376792,compare,Does the house have the same color as the tshirt?,no,yes,0
+1054889,2376792,query,Who is wearing a helmet?,skater,large,0
+063322,2376818,choose,Is the camera on the left side or on the right?,right,left,0
+063258,2376818,query,Who is wearing a sweater?,people,man,0
+19533908,2376891,query,What kind of clothing is black?,hat,chair,0
+19533916,2376891,logical,Are there any white hats or gloves?,no,yes,0
+01675812,2377235,query,What item of furniture is to the left of the couch?,end table,chair,0
+01675482,2377235,query,Which color is the shirt that is wearing shoes?,brown,black,0
+091042221,2377320,query,On which side of the photo is the pepper grinder?,right,left,0
+091042168,2377320,verify,Is the cooked food to the right of the saucer in the top?,yes,yes,1
+1468931,2377537,query,Which place is it?,sidewalk,street,0
+1469178,2377537,choose,Is the boy to the right or to the left of the parked vehicle that is to the right of the bike?,right,left,0
+03983096,2377682,verify,Do you see any fence to the right of the vehicle near the grass?,yes,yes,1
+03983083,2377682,verify,Is there a fence in this image?,yes,yes,1
+09143667,2377940,query,What is the blue clothing item in the photo?,jacket,shirt,0
+09143711,2377940,query,Which color are the trousers?,purple,white,0
+01582799,2378055,verify,Is the white bag to the left of the guests on the right?,yes,no,0
+01582833,2378055,query,On which side are the guests?,right,left,0
+0959283,2378235,choose,Are these cows or horses?,cows,long,0
+0959344,2378235,logical,Are there either panda bears or cheetahs in the image?,no,no,1
+124606,2378417,logical,Are there both windows and doors in this image?,yes,yes,1
+124628,2378417,logical,Are there batteries or sugar packets?,no,yes,0
+01163692,2378434,query,What kind of vehicle is in the station?,train,bus,0
+01163699,2378434,query,What's on the platform?,train,grass,0
+16921969,2378471,query,What is the device to the right of the entertainment center?,remote control,laptop,0
+16921943,2378471,query,What is in the cabinet?,television,shirt,0
+04705846,2378852,query,What is the item of furniture that is to the left of the appliance that the pan is on?,table,chair,0
+04705639,2378852,logical,Are there utensils or fire hydrants?,no,no,1
+13927959,2378923,logical,Is there any horse or pig in the image?,no,yes,0
+13928028,2378923,logical,Are there either keyboards or motorbikes?,no,yes,0
+18995618,2378967,query,How big is the dog?,large,man,0
+18995682,2378967,query,Which kind of animal is on top of the shore?,dog,horse,0
+01801420,2379114,query,What animal is brown?,giraffe,bus,0
+01801326,2379114,compare,Is the roof different in color than the pole?,no,yes,0
+00389885,2379178,query,Which kind of fruit is on the table?,apple,shirt,0
+00389743,2379178,query,Who is talking on the phone?,woman,man,0
+18660883,2379401,query,What's the bear doing?,resting,long,0
+18660965,2379401,query,What is the bear doing?,lying,long,0
+17751156,2379457,query,What is the device to the left of the stuffed animal?,laptop,chair,0
+17751135,2379457,query,What kind of device is on top of the bed?,laptop,chair,0
+18637060,2379764,verify,Is there any ottoman below the pillow on the right?,no,no,1
+18636883,2379764,query,The picture is hanging above what?,bed,shirt,0
+0942266,2379897,query,What color do you think that microwave is?,gray,white,0
+0942156,2379897,query,What is the man doing?,talking,jacket,0
+11546713,2380112,query,What kind of vehicle is to the left of the man?,truck,bus,0
+11546538,2380112,query,What is the size of the truck tire?,large,large,1
+0727722,2380477,query,Who is wearing the glove?,man,man,1
+0727716,2380477,query,What is he throwing?,ball,hat,0
+08206995,2380663,query,Which kind of animal is this?,bull,chair,0
+08207044,2380663,verify,Are there any seagulls on the beach the couple is walking along?,no,yes,0
+13483007,2380691,choose,Is the man standing or running?,running,jacket,0
+13482989,2380691,logical,Is the tennis ball round and white?,no,yes,0
+07922163,2380853,compare,Are the bike and the umbrella the same color?,no,yes,0
+07922144,2380853,compare,Do the bike and the frame have a different colors?,no,yes,0
+001058144,2380873,query,Who is dressed in pink?,woman,man,0
+001058272,2380873,query,What color is the container that is held by the man?,white,black,0
+13120780,2381398,logical,Are there either pillows or laptops?,no,no,1
+13120595,2381398,logical,Do you see both boxes and donuts in the picture?,yes,no,0
+14150536,2381855,choose,Is the rose near the window open or closed?,open,long,0
+14150493,2381855,verify,Does the rose of the vase look open?,yes,long,0
+061052613,2381876,verify,Is there a television to the left of the lamp on the right side?,no,yes,0
+061052576,2381876,verify,Is the car in the top of the photo?,no,yes,0
+19313797,2381995,query,What's in front of the palm trees?,tents,skateboard,0
+19313477,2381995,query,On which side is the thin person?,right,right,1
+0087060,2382123,verify,Is the person that is to the right of the horse wearing a hat?,no,no,1
+0087058,2382123,query,What is the person that is to the right of the horse wearing?,helmet,shirt,0
+09745207,2382208,query,What kind of vehicle is to the left of the bus?,truck,bus,0
+09744956,2382208,query,What type of vehicle is to the right of the truck on the left of the image?,car,bus,0
+17536848,2382239,query,What kind of furniture is the book on?,chair,chair,1
+17536847,2382239,query,What is the item of furniture that the book is on called?,chair,chair,1
+00143831,2382258,compare,Are both the puddle and the sky the same color?,yes,yes,1
+00143958,2382258,query,What kind of animal is black?,zebra,train,0
+05691537,2382828,query,How is the weather?,sunny,shirt,0
+05691640,2382828,query,What is the elephant in the zoo holding?,hat,shirt,0
+17317057,2382855,query,What is the color of the shirt?,white,white,1
+17317074,2382855,query,The wheels have what color?,red,white,0
+04255603,2382874,query,On what is the person to the left of the pillow sitting?,bed,shirt,0
+04255968,2382874,choose,"What item of furniture is this, a coffee table or a bed?",bed,chair,0
+09781146,2383225,verify,Does the person to the right of the racket appear to be talking?,no,yes,0
+09781141,2383225,query,Who in this picture is playing?,woman,man,0
+11121018,2383270,query,Who is sitting at the table?,man,large,0
+11121323,2383270,query,Which kind of furniture is thick?,table,chair,0
+01303922,2383451,query,On which side is the blue bag?,left,right,0
+01303986,2383451,verify,Is the vest green?,yes,yes,1
+08157636,2383479,query,On which side of the image is the potato?,left,left,1
+08157532,2383479,verify,Is there any food to the left of the man?,yes,yes,1
+06582900,2383490,query,What animal is brown?,polar bear,chair,0
+06582899,2383490,query,What is the animal that is brown?,polar bear,chair,0
+03318478,2383905,choose,Are the benches to the left or to the right of the man that is sitting on the bleachers?,left,right,0
+03318372,2383905,compare,What do the bleachers and the benches have in common?,material,shirt,0
+11730399,2383963,query,What is the man on the beach holding?,surfboard,shirt,0
+11730410,2383963,query,What is the man holding?,surfboard,shirt,0
+02717887,2384063,query,Where is the man?,snow,skateboard,0
+02718017,2384063,query,What is the woman wearing?,jacket,shirt,0
+05249204,2384131,choose,Is this a dog or a cat?,cat,chair,0
+05249184,2384131,query,What kind of animal is on?,cat,chair,0
+05262986,2384229,choose,Are the curtains to the left or to the right of the blond woman?,left,left,1
+05262874,2384229,verify,Do you see a fence to the left of the people in the top of the photo?,no,no,1
+05778655,2384651,query,What is located on top of the water?,surfboard,shirt,0
+05778696,2384651,verify,Does the man wear shorts?,no,yes,0
+01650065,2384793,verify,Is the white keyboard behind the book?,yes,no,0
+01650054,2384793,choose,"What type of furniture is the keyboard on, a desk or an ottoman?",desk,chair,0
+1573711,2384812,query,Who are the shorts worn on?,boy,man,0
+1573568,2384812,query,Where is the boy?,beach,skateboard,0
+08244409,2384830,query,What is the fork on?,placemat,table,0
+08243989,2384830,logical,Are there both cups and knives in the picture?,no,yes,0
+04417219,2384905,query,What is the sidewalk made of?,brick,shirt,0
+04417264,2384905,query,Which color is the shoe?,white,white,1
+0545173,2385032,verify,Does the stroller have white color?,no,no,1
+0544985,2385032,query,Which place is it?,path,skateboard,0
+12951730,2385163,choose,Is the man to the right or to the left of the woman?,left,right,0
+12951664,2385163,verify,Is the person that is to the left of the woman wearing glasses?,yes,no,0
+13318018,2385195,query,Which kind of animal is to the right of the trash bag?,bear,horse,0
+13318055,2385195,query,What is the bear in?,trash bag,jacket,0
+03674186,2385788,query,What is the tag that is made of metal attached to?,collar,chair,0
+03674193,2385788,query,What's the tag hanging from?,collar,grass,0
+01331227,2385857,query,Which place is it?,zoo,long,0
+01331273,2385857,choose,"Which material do you think is used to make the basket, wire or plastic?",wire,long,0
+01332010,2385859,logical,Is there any cup or fork?,yes,yes,1
+01332276,2385859,logical,Are there both a cup and a bottle in the picture?,yes,yes,1
+05709583,2386337,query,Which kind of animal is walking along the sand?,horse,horse,1
+05709495,2386337,choose,Is the brown island small or large?,small,man,0
+16464339,2386341,verify,Does the cat that is sitting look black?,no,yes,0
+16464265,2386341,compare,Do the shelf and the flower have the same color?,no,yes,0
+091039168,2386440,choose,"On what vehicle is the ladder, a bus or a truck?",truck,truck,1
+091039050,2386440,choose,Is the crowd beside the truck large or small?,small,man,0
+00611763,2386537,query,What color is the bus behind the other bus?,white,blue,0
+00611898,2386537,choose,Are the people on the left or on the right side of the photo?,left,right,0
+09175129,2386899,choose,Is the tennis racket to the left or to the right of the ball?,right,right,1
+09175315,2386899,verify,Does the shirt look white?,yes,no,0
+01974200,2386936,verify,Is there an elephant behind the black fence?,no,yes,0
+01974502,2386936,query,What is the animal that is standing in the grass?,elephant,bed,0
+01588692,2387080,verify,Is the large suitcase to the right of the bag that is to the left of the chair?,no,no,1
+01588206,2387080,verify,Are there vacua near the suitcase to the left of the bag?,yes,no,0
+06408695,2387207,logical,Do you see either a skateboard or a bike that are not black?,no,no,1
+06408619,2387207,compare,Is the arrow different in color than the jacket?,yes,no,0
+17663022,2387312,query,How's the weather?,partly cloudy,yes,0
+17663149,2387312,choose,Does the sky look partly cloudy or clear?,partly cloudy,yes,0
+02953979,2387508,logical,Is the car to the left of the other car blue and small?,yes,no,0
+02953879,2387508,choose,Is the woman to the left or to the right of the stroller which is to the right of the car?,right,right,1
+00338020,2387637,query,What is in the white refrigerator?,ice maker,table,0
+00337975,2387637,query,What kind of appliance is below the cabinets made of wood?,refrigerator,table,0
+0126421,2387706,choose,Is the man to the right or to the left of the person that wears a hat?,left,right,0
+0126606,2387706,logical,Are there both window and a door in this picture?,no,yes,0
+05767656,2387756,query,What is the color of the traffic lights in the middle?,red,black,0
+05767504,2387756,query,What vehicle is driving on the street?,car,chair,0
+1645103,2387991,query,What is the piece of furniture that the blanket is on?,chair,chair,1
+1645007,2387991,query,What is covered by the flowers?,seat,grass,0
+06121315,2388285,choose,"How does that helmet look like, blue or silver?",silver,yes,0
+06121383,2388285,logical,Does the sky look blue and clear?,no,yes,0
+14858099,2388625,logical,Are there both glasses and women in this photo?,yes,no,0
+14858074,2388625,query,What kind of device is on the wall?,television,shirt,0
+10737816,2388975,verify,Are there any bowls to the left of the woman that is to the right of the kid?,no,yes,0
+10737786,2388975,query,What is the food on the white plate?,sandwich,hot dog,0
+17699781,2389153,query,Who is wearing the helmet?,woman,man,0
+17699635,2389153,compare,Do the pole and the helmet have a different colors?,yes,yes,1
+18469908,2389268,query,What is the color of the food near the hamburger?,brown,black,0
+18469983,2389268,choose,Is the cup to the right or to the left of the napkin?,left,right,0
+08296306,2389735,verify,Do you see any cake on the plate?,no,yes,0
+08296520,2389735,query,What's in the glass?,juice,hot dog,0
+17436618,2389748,verify,Does the long mirror look rectangular?,no,yes,0
+17436895,2389748,query,What kind of device is to the right of the rug?,radio,chair,0
+00135283,2390060,verify,Is the flag blue?,yes,yes,1
+00135264,2390060,logical,Are there flags or pictures?,yes,yes,1
+14600058,2390092,query,On which side are the orange carrots?,right,left,0
+14600148,2390092,verify,Are the green beans on the left side?,no,yes,0
+06146421,2390480,choose,Is the toilet lid brown or white?,white,black,0
+06146436,2390480,choose,"In which part of the photo is the box, the bottom or the top?",top,top,1
+15615726,2390537,query,What is the plate made of?,glass,bed,0
+15615648,2390537,query,Which kind of baked good is square?,donuts,hot dog,0
+171031268,2390560,choose,Is the pot to the left or to the right of the plate that is to the left of the jar?,left,left,1
+171031476,2390560,query,What's located on top of the blanket?,plate,hot dog,0
+15127294,2390938,query,What fruit is on the plate that is on the table?,strawberry,table,0
+15127075,2390938,logical,Are there tea pots or cabinets in this photo?,yes,yes,1
+17748391,2390951,query,How is the animal that is striped called?,zebra,chair,0
+17748444,2390951,logical,Is there a fence or an elephant in the scene?,no,no,1
+00730942,2391046,choose,"What color is the beard, brown or white?",brown,white,0
+00730866,2391046,query,What is the color of the glasses on the right side of the picture?,gold,white,0
+08606853,2391115,logical,Is the bacon to the left of the chair both cooked and red?,no,yes,0
+08607019,2391115,query,On which side of the photo is the person?,right,left,0
+17836707,2391143,query,The pillows are on what?,comforter,shirt,0
+17836672,2391143,logical,Are there either any maroon pillows or rugs?,yes,no,0
+19472956,2391160,choose,Is the man to the left or to the right of the people that ride the bus?,left,right,0
+19473071,2391160,verify,Does the water have green color?,no,yes,0
+14225487,2391252,choose,Is the dispenser on the right side or on the left?,right,right,1
+14225480,2391252,choose,Is the mirror to the right or to the left of the dispenser that hangs on the wall?,left,right,0
+14354843,2391318,query,Who is playing frisbee?,people,girl,0
+14354734,2391318,query,What is the man doing?,running,jacket,0
+10558890,2391457,query,What color is that hair?,brown,white,0
+10558876,2391457,verify,Are there any men to the left of the fence?,yes,yes,1
+12401491,2391642,choose,Is the bottle to the left or to the right of the large bowl?,left,right,0
+12401644,2391642,query,The person to the left of the bowl is wearing what?,apron,shirt,0
+16389104,2391657,query,What color does the door have?,green,blue,0
+16389065,2391657,query,Which color does the bed on the left side have?,green,blue,0
+0074620,2391748,logical,Do you see any fences or skis in the picture?,yes,yes,1
+0074826,2391748,query,Who is in front of the fence?,woman,man,0
+16159495,2391752,query,What is the length of the hair the lady is touching?,short,bench,0
+16159354,2391752,compare,Is the color of the hat different than the cap?,no,yes,0
+16160423,2391757,logical,Are there any glasses or benches?,yes,yes,1
+16160372,2391757,query,Who is posing?,people,man,0
+04955578,2391763,query,What's in front of the coffee table?,television,hot dog,0
+04955716,2391763,logical,Are there any cones or salt shakers?,no,yes,0
+0356406,2391835,query,What is worn on the man?,jeans,shirt,0
+0356530,2391835,verify,Is the man in front of the tree catching a ball?,no,no,1
+11445703,2391915,query,Which kind of vehicle is large?,train,bus,0
+11445634,2391915,query,Who is watching the man?,women,large,0
+17519866,2391939,choose,Is the fence to the left or to the right of the cars that are shown in the scene?,left,left,1
+17520025,2391939,query,On which side is the pine tree?,left,left,1
+00836127,2391960,query,Which color is the scooter?,white,blue,0
+00836141,2391960,verify,Is the scooter to the right of a motorcycle?,yes,yes,1
+18775181,2392049,choose,Is the door made of metal or wood?,metal,long,0
+18775085,2392049,query,What toy are the bushes behind of?,stuffed bear,long,0
+01642667,2392147,choose,Is the wood chair in the bottom part or in the top of the image?,top,top,1
+01642398,2392147,logical,Are there both a pizza and a plate in the picture?,yes,yes,1
+18976680,2392274,query,How big is the window?,small,man,0
+18976732,2392274,query,What is the person that is to the left of the lamp wearing?,necklace,shirt,0
+02185064,2392303,verify,Is it an indoors scene?,no,yes,0
+02185359,2392303,logical,Are there ice-cream cones or mannequins?,no,yes,0
+12649214,2392384,query,Where is the bus?,street,street,1
+12649231,2392384,query,What is in front of the sky?,tree,street,0
+02411876,2392595,query,What is the girl holding?,camera,shirt,0
+02411786,2392595,verify,Is the laptop to the right of a keyboard?,no,no,1
+05862710,2392833,verify,Is there any fence near the players on the left?,yes,no,0
+05862900,2392833,query,Who is holding the bat?,batter,man,0
+066336,2392888,query,Who is wearing a shirt?,man,man,1
+066365,2392888,query,How wide is the ski that is to the right of the other ski?,wide,skateboard,0
+1182614,2393309,verify,Does the bus to the left of the pedestrian look white?,no,no,1
+1182496,2393309,choose,Are the people in the bottom or in the top?,bottom,top,0
+02662600,2393381,query,Who is walking?,girl,man,0
+02662721,2393381,query,What is the boy that is to the right of the child doing?,skiing,jacket,0
+02207986,2393892,query,How long is the shirt?,short,shirt,0
+02208057,2393892,query,What is the vehicle that the seat is inside of?,car,chair,0
+16153501,2394017,query,What is on the salad?,dressing,hot dog,0
+16153599,2394017,query,Which side of the image is the small food on?,left,left,1
+10676694,2394089,verify,Does the jacket have red color?,yes,no,0
+10676771,2394089,logical,Are the skis long and red?,yes,no,0
+00445609,2394163,logical,Do you see both doors and windows?,yes,yes,1
+00445676,2394163,logical,Are there either any cars or trains in the photo?,yes,yes,1
+08954996,2394336,choose,Is this a squirrel or a cat?,cat,chair,0
+08955002,2394336,query,What color is the animal that is standing on the toilet?,orange,black,0
+07281634,2394458,query,Which side of the photo is the plastic cup on?,left,left,1
+07281610,2394458,verify,Are there cups in this picture?,yes,no,0
+03434593,2394519,query,What's located on top of the table?,lamp,shirt,0
+03434767,2394519,query,What is the chair to the left of the other chair made of?,wood,shirt,0
+1847684,2394625,choose,"What color is the frisbee, blue or yellow?",blue,white,0
+1847749,2394625,query,What is under the sweater?,dress shirt,jacket,0
+181014708,2394889,query,The person that to the left of the can wears what?,shorts,shirt,0
+181014918,2394889,query,On which side is the mobile phone?,right,left,0
+10321237,2394900,query,The food on the right is of which color?,green,black,0
+10321320,2394900,query,Which kind of food is not white?,broccoli,hot dog,0
+06122970,2395059,query,Which side of the photo are the white curtains on?,right,left,0
+06123120,2395059,verify,Is there a chair that is not tan?,no,yes,0
+10223324,2395221,logical,Are there any pigeons or seagulls that are not white?,no,no,1
+10223330,2395221,query,Which kind of animal is on the beach?,seagulls,chair,0
+14161168,2395232,query,What is the watercraft that is behind the man on the left of the picture?,canoe,shirt,0
+14161122,2395232,query,What animal is in the water?,cow,horse,0
+03676994,2395373,choose,Does the ground look rocky or grassy?,rocky,yes,0
+03676969,2395373,query,What color is that shirt?,gray,white,0
+0169018,2395537,query,What vehicle is to the left of the passenger?,truck,chair,0
+0169045,2395537,query,Which kind of vehicle is to the left of the taxi?,trailer,chair,0
+05353515,2395794,verify,Is the man wearing a hat?,yes,yes,1
+05353472,2395794,query,What color is the straw hat?,tan,blue,0
+13237530,2396091,logical,Do you see any motorcycles or cars that are black?,yes,yes,1
+13237601,2396091,verify,Do you see men behind the parked motorcycle?,no,yes,0
+15994502,2396295,verify,Does the vehicle to the right of the truck have white color?,no,no,1
+15994281,2396295,verify,Is the train car on the right of the picture?,yes,no,0
+06877372,2396385,logical,Does the headboard look wooden and black?,no,no,1
+06877365,2396385,query,On which side of the picture are the drawers?,left,left,1
+18766053,2396393,query,Who is sitting?,people,large,0
+18766078,2396393,choose,Are the tables to the right or to the left of the person that is walking?,left,left,1
+171002920,2396519,query,What is the food above the table?,donut,hot dog,0
+171003136,2396519,query,Which kind of baked good is above the table?,donuts,hot dog,0
+01261566,2397035,query,What animal is young?,calf,chair,0
+01261548,2397035,query,What is the man holding?,stick,street,0
+19929864,2397231,query,What's the bench in front of?,tree,hot dog,0
+19929650,2397231,verify,Is the porch dry?,no,no,1
+15639955,2397504,logical,Does the table look round and small?,no,yes,0
+15639852,2397504,verify,Are the napkins on a mirror?,no,yes,0
+12663655,2397600,query,Who is dressed in black?,boy,man,0
+12663586,2397600,verify,Does the happy man hold a plate?,no,yes,0
+01893016,2397720,query,What is in the bowl to the right of the vegetable?,noodles,hot dog,0
+01893048,2397720,choose,Is the container to the right of the bowl black or white?,black,black,1
+1495111,2397743,query,What is the color of the traffic light that is on the right?,yellow,blue,0
+1495002,2397743,compare,Are both the door of the building and the post made of the same material?,no,no,1
+13515531,2397987,choose,Is the device to the right of the curtains small or maybe large?,large,man,0
+13515513,2397987,logical,Are there any laptop computers or televisions that are not large?,no,no,1
+16713276,2398108,verify,Is the lady to the left of the wine that is in the middle?,yes,no,0
+16713388,2398108,choose,"Which type of clothing is not black, the suit or the jacket?",jacket,shirt,0
+06217954,2398310,verify,Does the train to the right of the other train have white color?,no,yes,0
+06218076,2398310,verify,Is there a fence to the right of the green train?,yes,yes,1
+10554696,2398679,logical,Are there both vegetables and plates in this photo?,no,yes,0
+10554648,2398679,logical,Are there both vegetables and peppers in the image?,yes,yes,1
+00697057,2398883,query,Who is wearing a hat?,woman,man,0
+00696946,2398883,logical,Are there birds or parrots?,yes,yes,1
+11196675,2399027,query,What kind of clothing is not edged?,pants,laptop,0
+11196824,2399027,choose,Is that a bed or a couch?,bed,chair,0
+09581184,2399046,verify,Is the woman wearing a dress?,no,yes,0
+09581189,2399046,logical,Are there chairs or bottles that are red?,yes,yes,1
+15891544,2399168,query,Which side is the ladder on?,right,right,1
+15891570,2399168,verify,Are there passengers on the train?,no,no,1
+0824975,2399190,verify,Are there any boys near the man on the right side of the photo?,no,no,1
+0824889,2399190,choose,Is the man talking or posing?,posing,no,0
+10144598,2399206,verify,Is the man in front of a curtain?,no,yes,0
+10144500,2399206,logical,Does that plane look striped and orange?,yes,yes,1
+04885202,2399421,choose,"Which material is used to make the fence by the road, wood or wire?",wood,hat,0
+04885220,2399421,logical,Are there any trains or vans in the picture?,no,yes,0
+07837629,2399431,query,What is the person that is to the right of the man wearing?,dress,shirt,0
+07837617,2399431,choose,Is the woman in the bottom or in the top of the image?,bottom,top,0
+01584479,2399600,query,Who is holding the large bag?,lady,man,0
+01584358,2399600,verify,Does the shirt of the woman have orange color?,no,no,1
+04897252,2399886,compare,Do the wall and the chair have the same color?,no,yes,0
+04897479,2399886,logical,Does the plate under the mug look large and white?,no,yes,0
+1014649,2399995,verify,Does the kite have yellow color?,no,no,1
+1014625,2399995,verify,Are there any kites?,yes,no,0
+1630931,2400339,query,Who is wearing a shirt?,umpire,man,0
+1630718,2400339,choose,Is the batter to the right or to the left of the catcher that is to the left of the umpire?,left,right,0
+12536789,2400415,query,Which kind of animal is behind the fence?,elephants,chair,0
+12536649,2400415,choose,Is the red SUV on the right or on the left?,right,right,1
+0642746,2400484,logical,Is the train vintage and black?,yes,yes,1
+0642735,2400484,query,What vehicle is not vintage?,car,bus,0
+05768070,2400618,query,What is located on top of the wall?,house,grass,0
+05768303,2400618,query,What vehicle is black?,locomotive,bus,0
+00202625,2400688,compare,Is the color of the shirt the same as the fountain?,no,yes,0
+00202723,2400688,choose,"What is the person that is to the right of the fire hydrant doing, surfing or skating?",skating,jacket,0
+01763831,2400752,query,What are the vehicles that are in the street that is black?,cars,grass,0
+01763652,2400752,query,How's the weather?,foggy,long,0
+17370049,2400855,verify,Are there any monkeys on top of the animals that are behind the goat?,yes,yes,1
+17369938,2400855,query,What is seen through the leaves?,sky,long,0
+08223601,2400861,compare,Do the radiator and the toilet have a different colors?,yes,no,0
+08223849,2400861,verify,Is there a bench near the trash bin in the center?,no,no,1
+04264288,2400875,choose,"What is the log behind of, a melon or a watermelon?",watermelon,long,0
+04264274,2400875,query,What is in front of the log?,watermelon,long,0
+12316284,2400998,query,Which side is the striped sheet on?,left,left,1
+12316237,2400998,query,What is the piece of furniture that is to the left of the desk?,nightstand,chair,0
+10378770,2401699,query,What is the sign on?,post,hot dog,0
+10378769,2401699,query,The sign is on what?,post,hot dog,0
+19111337,2402121,verify,Is the woman holding the silver device to the left of the curtain?,yes,yes,1
+19111308,2402121,query,Who is wearing the pants?,woman,man,0
+04472148,2402155,query,How is the weather?,overcast,yes,0
+04472237,2402155,verify,Is the person to the right of the train wearing a hat?,no,yes,0
+14263084,2402329,query,On which side of the picture is the monitor?,right,left,0
+14263151,2402329,verify,Do you see any chairs to the right of the man that is wearing jeans?,yes,no,0
+03395688,2402775,query,Which place is it?,road,skateboard,0
+03395780,2402775,verify,Is the vehicle to the left of the parking meter covered in rain?,yes,no,0
+00889678,2403039,query,What type of animal is in front of the small tree?,goats,bed,0
+00889726,2403039,choose,"In which part of the photo is the sheep, the bottom or the top?",top,bottom,0
+05276981,2403045,query,What does the man wear?,shirt,shirt,1
+05276823,2403045,logical,Are there trash cans or dry-erase boards?,no,yes,0
+17889864,2403107,logical,Are there both shelves and refrigerators in this image?,yes,no,0
+17889845,2403107,query,What is the red container full of?,beans,table,0
+13483122,2403364,query,What fruit is full?,apple,table,0
+13483188,2403364,query,What is the name of the fruit above the green grass?,apple,table,0
+11186029,2403401,query,What is the color of the counter in front of the cutting board?,tan,black,0
+11185790,2403401,compare,Do the floor and the dishwasher have the same color?,yes,no,0
+07235564,2403439,choose,Is the tower on the right or on the left of the image?,left,left,1
+07235616,2403439,query,Which kind of vehicle is yellow?,train,bus,0
+17455748,2403572,compare,What do both the horse and the cowboy hat have in common?,color,shirt,0
+17455779,2403572,query,What kind of animal is white?,horse,horse,1
+14877368,2403756,verify,Is the mirror small?,no,no,1
+14877246,2403756,query,What's on the ceiling?,fan,hot dog,0
+13127852,2403783,query,The cup that is to the left of the wine is of what size?,small,yes,0
+13127413,2403783,query,What is the woman holding?,cup,shirt,0
+11616238,2403814,query,The shorts are what color?,blue,white,0
+11616179,2403814,query,On which side of the photo is the chair?,right,right,1
+16936498,2403857,query,Who is in front of the chair?,man,man,1
+16936557,2403857,verify,Are there any chairs on the side of the person that is wearing trousers?,yes,no,0
+09212526,2404215,choose,Is the shirt black or pink?,pink,blue,0
+09212474,2404215,query,Who is the crowd watching?,woman,man,0
+01345599,2404342,logical,Are there wagons or tractors?,no,yes,0
+01345609,2404342,verify,Do you see any cars to the right of the man?,yes,yes,1
+12112367,2404370,query,What animal is in the zoo?,giraffe,bed,0
+12112438,2404370,verify,Is there a short giraffe in the photo?,yes,yes,1
+15483268,2404536,query,What bag is the logo on?,shopping bag,shirt,0
+15483231,2404536,query,What is the woman that is to the left of the man looking at?,phone,shirt,0
+12909435,2404592,query,What is the ceiling made of?,brick,shirt,0
+12909501,2404592,query,What color are the boxes the book is to the right of?,yellow,white,0
+10955873,2404618,query,Which place is it?,pond,long,0
+10955897,2404618,verify,Do you see any kittens in the lake?,no,yes,0
+1425346,2404639,query,What is on the saucer to the right of the blackberries?,dessert,hot dog,0
+1425207,2404639,logical,Does the table look large and smooth?,yes,yes,1
+02914005,2404849,query,What is the food that that knife is cutting?,pizza,shirt,0
+02913973,2404849,query,Who is wearing pants?,child,man,0
+19606149,2404854,verify,Is there a pot near the gravel?,yes,no,0
+19606296,2404854,query,What material do you think is this fence?,wood,street,0
+01532316,2405043,query,What color does the sky have?,blue,white,0
+01532306,2405043,query,Which place is it?,ocean,skateboard,0
+00576640,2405114,verify,Are there any white tables in this image?,yes,yes,1
+00576810,2405114,query,What is the fruit that is in the bowl?,orange,table,0
+07349458,2405174,query,What is the item of furniture that the person to the left of the men is sitting on?,bar stool,chair,0
+07349456,2405174,query,What is the woman sitting on?,bar stool,shirt,0
+10131992,2405229,query,What's under the cake?,platter,long,0
+10132216,2405229,verify,Is this cake on top of a plate?,no,yes,0
+10141205,2405310,verify,Is the shelf on the right side?,yes,no,0
+10141254,2405310,logical,Are there either beds or curtains in the picture?,no,no,1
+1813422,2405330,verify,Are the pots to the right of a scooter?,no,no,1
+1813366,2405330,logical,Are there wheelchairs or parachutes?,no,no,1
+15849915,2405354,query,Who is wearing a helmet?,man,man,1
+15849950,2405354,verify,Does the man on the field wear shorts?,no,no,1
+13136447,2405555,choose,Is the dog on the left side or on the right of the image?,right,right,1
+13136363,2405555,query,What animal is followed by the dog?,horse,chair,0
+13758983,2405621,query,The napkin is on what?,counter,laptop,0
+13759099,2405621,query,What fruit is on the cutting board?,orange,laptop,0
+05515983,2405722,verify,Is the parrot in front of a fence?,yes,no,0
+05515766,2405722,compare,Does the sky have a different color than the ladder?,no,no,1
+00844344,2405877,verify,Is the silver ladder to the left of the tennis ball that looks yellow?,yes,yes,1
+00844330,2405877,choose,Is the silver ladder in the top or in the bottom of the picture?,top,bottom,0
+04875462,2405883,query,Which kind of food is not eaten?,orange,hot dog,0
+04875495,2405883,query,What type of food is not rainbow colored?,orange,hot dog,0
+08819706,2405896,compare,Do the jar and the plate have a different colors?,no,no,1
+08820235,2405896,choose,Is the pot in the top part or in the bottom of the image?,top,top,1
+05743540,2406059,query,What is the color of the car?,pink,black,0
+05743586,2406059,choose,Is the pink car to the right or to the left of the vehicle that looks gray and black?,right,right,1
+08438475,2406321,query,What is the device that the cat is sitting on?,laptop,chair,0
+08438477,2406321,query,What kind of device is the cat sitting on?,laptop,chair,0
+11366901,2406331,choose,Is the black mirror on the left or on the right of the image?,right,right,1
+11366843,2406331,query,Who is wearing sandals?,woman,man,0
+02352067,2406586,query,What is sitting on top of the desk?,keyboard,hot dog,0
+02352104,2406586,logical,Are there both computer mice and computer monitors in this picture?,no,no,1
+091049660,2406772,query,What is the weight of the bathtub?,light,grass,0
+091049584,2406772,query,Which kind of animal is standing?,elephant,bed,0
+03113216,2407164,choose,Is the large mirror to the left or to the right of the clock on the wall?,right,left,0
+03113309,2407164,verify,Does the person with the baby look brunette?,yes,yes,1
+00452978,2407184,choose,Is the fresh broccoli to the right or to the left of the cooked tomato?,left,left,1
+00452974,2407184,verify,Is that broccoli to the left of a potato?,no,yes,0
+06937649,2407225,verify,Are there fences to the left of the house the porch is on?,yes,no,0
+06937680,2407225,verify,Does the door have green color?,yes,no,0
+02531963,2407294,query,What are the brown items of clothing?,pants,shirt,0
+02532159,2407294,query,What kind of device is to the left of the man?,screen,shirt,0
+10435512,2407451,logical,Do you see cameras or phones?,yes,yes,1
+10435059,2407451,choose,Is the wood cabinet on the left side or on the right?,right,right,1
+11594916,2407602,query,What kind of device is on the floor?,calculator,chair,0
+11594844,2407602,logical,Do you see both doors and windows?,no,yes,0
+14963745,2407790,query,What is the number on?,shelf,hot dog,0
+14963577,2407790,query,What is the white item of furniture?,shelf,chair,0
+03799170,2407938,verify,Is this a beach?,yes,yes,1
+03799752,2407938,verify,Does the person to the right of the person wear a helmet?,yes,yes,1
+1116285,2407974,query,What do you think is underneath the bathroom sink?,bath towel,hot dog,0
+1116239,2407974,choose,Is this a mirror or a bed?,mirror,chair,0
+19576704,2408099,verify,Do the large windows look blue?,no,no,1
+19576939,2408099,logical,Do the trees look green and short?,no,no,1
+03367224,2408211,logical,Are there any chandeliers or sugar packets?,no,yes,0
+03367199,2408211,verify,Are the people that are to the right of the driver boarding a train?,no,yes,0
+01998459,2408244,query,What is he in front of?,trees,skateboard,0
+01998385,2408244,choose,Is the gray shirt short or long?,short,skateboard,0
+10161135,2408305,query,What is in the water?,ball,long,0
+10161115,2408305,query,On which side of the picture is the large ball?,left,right,0
+09502735,2408425,logical,Are there any fences or surfboards?,yes,yes,1
+09502687,2408425,query,What is the man above the surfboard wearing?,shorts,shirt,0
+13517501,2408450,query,What vehicle is this?,train,bus,0
+13517309,2408450,query,How is the weather?,cloudless,street,0
+11640301,2408487,query,What color does the dog have?,tan,blue,0
+11640343,2408487,query,Which kind of animal is jumping in the water?,dog,chair,0
+00434584,2408532,query,The cat is in what?,sink,glass,0
+00434412,2408532,query,What is the towel on?,counter,shirt,0
+01744475,2408563,logical,Is the wine bottle on the table black and closed?,yes,yes,1
+01744317,2408563,verify,Does the flower that is sitting-down look purple?,no,yes,0
+10324248,2408676,query,What color is the helmet?,red,white,0
+10324179,2408676,compare,Do the gloves have a different color than the pants?,no,no,1
+18784447,2409167,compare,Is the color of the sky the same as the park?,no,no,1
+18784475,2409167,query,What is the sign that is below the white park?,street sign,hot dog,0
+133024,2409219,query,What is the girl to the right of the butterfly holding?,tongs,table,0
+133105,2409219,query,What vegetable do you think is to the left of the kid that is picking up the chicken?,corn,hot dog,0
+03248859,2409316,logical,Does the airplane look small and blue?,no,no,1
+03248935,2409316,logical,Do you see any sand or grass that are brown?,yes,no,0
+02410221,2409470,query,What is pulled by the person that walks on the sand?,surfboard,shirt,0
+02410264,2409470,query,What is she pulling?,surfboard,shirt,0
+13710621,2409624,choose,Is the tennis ball to the right or to the left of the person that is holding the tennis racket?,left,right,0
+13710580,2409624,logical,Does the tennis ball look yellow and round?,yes,yes,1
+17569372,2409707,choose,Are the napkins to the right or to the left of the plate the cake is on?,left,left,1
+17569333,2409707,query,What color are the draperies?,brown,black,0
+02925469,2409741,query,On which side of the photo is the white fence?,left,right,0
+02925695,2409741,query,What's the woman in front of?,fence,hat,0
+07330097,2409802,query,What type of furniture is under the sink?,cabinets,chair,0
+07330162,2409802,verify,Does the plate to the right of the cabinets look silver?,no,yes,0
+01294435,2410018,query,Who is wearing a helmet?,umpire,man,0
+01294552,2410018,verify,Does the player that to the right of the umpire wear a cap?,no,no,1
+19618200,2410143,verify,Are there any fences in the scene that are metallic?,yes,yes,1
+19618210,2410143,query,What color do you think is the sky?,white,black,0
+02198992,2410230,query,He is on what?,stump,shirt,0
+02199071,2410230,choose,"Which material is used to make the man hat, straw or plastic?",straw,jacket,0
+03495576,2410346,verify,Is the person on the right side?,yes,yes,1
+03495541,2410346,query,Which side of the image is the telephone on?,right,left,0
+17934093,2410505,query,What is the piece of furniture that the blanket is on?,desk,chair,0
+17933701,2410505,verify,Is the lamp to the right of a pillow?,no,no,1
+03826248,2410596,logical,Are the train wheels black and round?,yes,yes,1
+03826292,2410596,query,Which kind of vehicle is it?,train,bus,0
+1132087,2410671,query,What is the bucket on?,fence,hot dog,0
+1132041,2410671,compare,Are the animals in the photo of different species?,yes,yes,1
+01481653,2410787,query,Which kind of furniture is it?,chair,chair,1
+01481695,2410787,query,What's the chair made of?,wood,chair,0
+08134880,2410808,query,What color is the counter top that the salt shaker is on?,dark,black,0
+08134683,2410808,verify,Is the plate food in front of the utensils?,yes,yes,1
+1245692,2410814,query,What is the animal that is standing on the ground?,sheep,chair,0
+1245720,2410814,query,What animal is standing in front of the wall?,sheep,chair,0
+161064300,2410860,query,What vehicle is it?,bus,chair,0
+161064247,2410860,query,What type of weather is?,overcast,shirt,0
+02228144,2410918,query,Who holds the bottle in the middle of the image?,boy,man,0
+02228256,2410918,verify,Is the blue pillow to the right of the boy that is holding the bottle?,no,no,1
+16800953,2410986,logical,Are there figurines or soap dispensers?,no,no,1
+16800926,2410986,query,What color is the surfboard?,white,white,1
+04174237,2411136,verify,Does his hair look gray?,yes,yes,1
+04173793,2411136,logical,Is the ring metallic and green?,no,yes,0
+03415240,2411180,verify,Is the weather sunny?,yes,yes,1
+03415245,2411180,choose,Is it an outdoors or indoors picture?,outdoors,bus,0
+03236145,2411222,query,What is this boy doing?,playing,jacket,0
+03236060,2411222,verify,Are there girls near the couch that is not dirty?,yes,no,0
+03659849,2411226,verify,Is the flag on a rope?,no,no,1
+03659916,2411226,query,What is floating on the water?,plants,shirt,0
+1771070,2411252,verify,Are there any fences?,yes,yes,1
+1771162,2411252,query,On which side of the image is the large tree?,right,right,1
+02584581,2411313,query,Who is wearing goggles?,girl,man,0
+02584602,2411313,query,Who is wearing a boot?,girl,man,0
+02625345,2411437,query,What appliance is in front of the cup that is to the right of the microwave?,blender,hat,0
+02625045,2411437,compare,Are both the shirt and the wall the same color?,no,yes,0
+00277708,2411516,query,On which side of the photo is the tent?,left,right,0
+00277544,2411516,query,What is the vehicle to the left of the person that is sitting on the bike?,truck,horse,0
+031058019,2411521,query,What is in the window?,pastries,hot dog,0
+031057898,2411521,query,What is in front of the pastry that is to the left of the donuts?,glass,hot dog,0
+17959022,2411672,query,How clean is the plane?,clean,long,0
+17959017,2411672,logical,Is the plane both clean and silver?,no,yes,0
+08730918,2412382,query,What animal is before the backpack?,dog,chair,0
+08730887,2412382,verify,Are there collars in the scene that are red?,yes,yes,1
+04977669,2412731,verify,Is the sky cloudy?,no,yes,0
+04977705,2412731,verify,Are there any animals to the right of the giraffe on the right?,no,yes,0
+04978993,2412735,query,What device is not large?,keyboard,bed,0
+04978704,2412735,verify,Does the mouse on the mouse pad have black color?,no,yes,0
+0972522,2412806,choose,Does the box look white or brown?,white,blue,0
+0972494,2412806,choose,Is the sky cloudy or cloudless?,cloudless,long,0
+16553197,2413209,query,What is the man riding?,scooter,jacket,0
+16552602,2413209,query,Who is wearing a shirt?,boy,man,0
+04728936,2413340,query,On which side is the pizza?,right,left,0
+04728963,2413340,verify,Is there any pizza on the pan in the bottom part of the picture?,yes,yes,1
+068943,2413380,query,Which kind of furniture is to the left of the guy?,chairs,chair,0
+068984,2413380,query,How are the pieces of furniture to the left of the man that wears headphones called?,chairs,chair,0
+19814607,2413727,query,Where is this giraffe?,forest,long,0
+19814466,2413727,query,The trees are where?,forest,long,0
+07360620,2414300,query,What's the woman wearing?,dress,shirt,0
+07360600,2414300,query,Who is sitting?,woman,man,0
+16753826,2414356,query,What animal is sitting in the box?,cats,chair,0
+16753884,2414356,verify,Is the mirror on the left side?,yes,yes,1
+01870080,2414630,verify,Does the surfboard have white color?,yes,yes,1
+01870116,2414630,verify,Does the undershirt look gray?,no,yes,0
+06527940,2414709,query,What is the man doing?,standing,bench,0
+06527943,2414709,verify,Does the man appear to be sitting?,no,no,1
+04164736,2415266,verify,Are there planes in the photograph?,no,yes,0
+04164648,2415266,query,What animal is flying in the sky?,seagull,chair,0
+14465578,2416038,logical,Is the grassy field large and green?,yes,no,0
+14465216,2416038,query,What color is the shirt the guy wears?,red,blue,0
+03595008,2416048,query,Which color is the ladder the woman is to the left of?,green,blue,0
+03595165,2416048,logical,Are there either any blue rackets or candles?,yes,no,0
+16148565,2416150,choose,Are the red vegetables to the left or to the right of the plastic container that is to the right of the vegetable?,right,right,1
+16148515,2416150,choose,"On which side of the picture are the red vegetables, the right or the left?",right,right,1
+00785496,2416195,query,What color is the dog that is to the left of the other dog?,black,black,1
+00785499,2416195,query,What is the animal that is to the right of the man that is leaning over the truck called?,dog,chair,0
+0139894,2416422,query,What is the cab in front of?,car,long,0
+0139892,2416422,query,What is in front of the dark car?,taxi,long,0
+05146787,2416978,query,What is the color of the plate on the right?,brown,brown,1
+05146740,2416978,verify,Is there a donut on the plate the cup is to the right of?,yes,yes,1
+17476426,2417477,query,What is the vehicle that is shown in this photograph called?,bus,car,0
+17476726,2417477,verify,Is the man with the bag wearing a cap?,yes,no,0
+115991,2417558,query,What kind of vegetable is it?,spinach,hot dog,0
+116099,2417558,query,What kind of food is to the right of the fruit plate?,cheese,hot dog,0
+00227237,2417560,logical,Are there both ties and glasses in the image?,yes,yes,1
+00227072,2417560,choose,"What kind of clothing is not black, the jacket or the suit?",suit,shirt,0
+15957668,2417595,query,Which kind of furniture is to the right of the computer?,chair,chair,1
+15957729,2417595,verify,Are there white pillows in the image?,no,no,1
+19871469,2417714,query,The sweater that is above the other sweater has what color?,green,white,0
+19871356,2417714,query,Of which color is the pillow to the right of the girl?,pink,white,0
+04740667,2417844,logical,Is the table cloth both checkered and red?,no,no,1
+04740702,2417844,query,Which kind of fast food is it?,hot dog,hot dog,1
+11864999,2417980,query,What kind of vehicle is green?,train,bus,0
+11865010,2417980,logical,Are there red trains or buses?,no,yes,0
+12968846,285993,verify,Is the weather clear?,no,no,1
+12968901,285993,query,Which side of the photo is the tall building on?,left,left,1
+06138401,2873,choose,Is the bike to the right or to the left of the woman with the coat?,left,left,1
+06138476,2873,verify,Are there any people to the right of the woman that is wearing a dress?,yes,no,0
+14201081,2993,verify,Does the sky look cloudy?,no,yes,0
+14201052,2993,query,Which place is it?,road,street,0
+14601296,3055,query,How large are the white clouds?,large,man,0
+14601443,3055,query,Who is wearing a shirt?,woman,man,0
+04243617,3250,verify,Is the car in the top?,no,no,1
+04243640,3250,query,What color is the sky?,white,blue,0
+17342845,3271,logical,Are there any white desk lamps or letters?,yes,no,0
+17342883,3271,choose,Is the vehicle to the right of the car gray or yellow?,gray,blue,0
+07640314,3381,logical,Are there both a door and a window in this photo?,no,no,1
+07640409,3381,verify,Are the chairs on the right side of the picture?,yes,no,0
+1295584,3500,logical,Are there any dogs or cats in this photo?,no,yes,0
+1295575,3500,verify,Does the hair have white color?,no,yes,0
+131020609,3509,query,What is on the glass?,paper,hot dog,0
+131020554,3509,choose,Is it outdoors or indoors?,indoors,chair,0
+01275423,3716,choose,"What color is the tower, white or red?",white,black,0
+01275415,3716,logical,Does the tower seem to be white and large?,yes,yes,1
+15870402,4079,query,What is the device to the left of the bed?,phone,laptop,0
+15870280,4079,query,What kind of furniture is to the right of the cabinet the lamp is on?,bed,chair,0
+17892907,4265,verify,Do the rocks that are not little look snowy?,no,no,1
+17892821,4265,query,How is the weather?,clear,long,0
+18491034,4377,query,Which side of the photo is the man on?,left,left,1
+18491045,4377,query,What is covered by the carpet?,steps,long,0
+01530367,4426,query,On which side of the picture is the metal fence?,left,left,1
+01530229,4426,query,Which place is it?,highway,street,0
+03658965,4548,query,What lies on the table by the chairs?,book,shirt,0
+03659151,4548,query,What is in the cabinet in this photograph?,drawer,shirt,0
+00577564,4559,query,Who looks at the fountain?,man,man,1
+00577424,4559,query,Who wears the socks?,woman,man,0
+0275124,4620,query,What is the piece of furniture that is to the right of the chair that is on the left side of the picture?,shelf,chair,0
+0275138,4620,query,Which kind of furniture is on the floor?,shelf,chair,0
+0275410,4622,query,What is the piece of furniture behind the chair in the middle?,table,chair,0
+0275606,4622,query,What is on the wood table?,computer,laptop,0
+19971150,4648,query,Which kind of furniture is to the left of the stove?,cabinets,chair,0
+19971163,4648,verify,Is the stove on the left side?,yes,no,0
+03811093,4776,query,Which side of the picture are the utensils on?,left,right,0
+03811156,4776,query,On which side of the image is the blue cup?,right,right,1
+001009875,497933,verify,Is the person that is to the right of the boy wearing a boot?,no,no,1
+001009873,497933,query,What is the person to the right of the boy wearing?,hat,jacket,0
+0766257,497942,compare,Are the container and the post made of the same material?,no,yes,0
+0766290,497942,choose,Is she to the right or to the left of the green container that is to the right of the sheep?,right,right,1
+08333079,498261,logical,Are there both trucks and vehicles in this image?,yes,no,0
+08333055,498261,query,What is the girl wearing?,vest,shirt,0
+1110346,498281,query,What type of animal is on the white pillow?,frog,chair,0
+1110528,498281,query,What is the animal that is to the right of the green pillow?,frog,chair,0
+12964600,575,query,What is the color of the cabinet to the right of the chair?,black,black,1
+12964544,575,query,What kind of device is on the table?,monitor,chair,0
+02495507,713115,query,How is the device to the left of the keyboard on the right of the picture called?,computer monitor,chair,0
+02495845,713115,choose,Is the laptop computer to the right or to the left of the computer monitor that is to the right of the bottle?,right,left,0
+09226921,713157,query,What is the color of the statue?,white,black,0
+09226905,713157,query,What is growing on the bush?,flower,bench,0
+02197707,713381,query,Which side of the image are the men on?,right,right,1
+02197909,713381,logical,Are there either flags or umbrellas in the picture?,yes,yes,1
+00937894,713542,logical,Are there both windows and doors in the picture?,yes,yes,1
+00937896,713542,logical,Are there black windows or cars?,yes,yes,1
+17291887,713559,query,What's the lid on?,jar,hot dog,0
+17292000,713559,choose,"In which part of the picture is the mustard bottle, the top or the bottom?",bottom,bottom,1
+15727276,713628,verify,Are there any televisions to the right of the bed the woman is in?,no,no,1
+15727336,713628,query,What device is to the right of the man in the middle?,phone,chair,0
+12419441,713806,query,On which side of the photo is the book?,right,left,0
+12419293,713806,verify,Do you see bottles to the left of the woman that is holding the book?,no,no,1
+12585511,713913,query,Which color is the skirt?,gray,black,0
+12585162,713913,verify,Are the blinds white?,no,no,1
+05845470,714,query,What vehicle is to the right of the fence?,car,car,1
+05845467,714,query,What is the vehicle that is to the right of the fence called?,car,car,1

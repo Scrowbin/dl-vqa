@@ -1,0 +1,21 @@
+All 2730 train/val images open correctly
+4771 train and 679 val questions, 1394 words, 605 answers, majority answer 'no', device cuda
+Downloading: "https://download.pytorch.org/models/resnet50-11ad3fa6.pth" to /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s]  9%|▉         | 8.88M/97.8M [00:00<00:01, 92.8MB/s] 31%|███       | 30.0M/97.8M [00:00<00:00, 168MB/s]  52%|█████▏    | 50.9M/97.8M [00:00<00:00, 189MB/s] 71%|███████   | 69.0M/97.8M [00:00<00:00, 184MB/s] 93%|█████████▎| 91.1M/97.8M [00:00<00:00, 201MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 190MB/s]
+baseline: 20,889,589 trainable parameters
+baseline epoch 1/15: train loss 4.866 acc 0.181 | val loss 3.513 acc 0.221 | 44s
+baseline epoch 2/15: train loss 3.772 acc 0.212 | val loss 3.040 acc 0.242 | 44s
+baseline epoch 3/15: train loss 3.488 acc 0.226 | val loss 2.866 acc 0.242 | 45s
+baseline epoch 4/15: train loss 3.359 acc 0.238 | val loss 2.830 acc 0.250 | 44s
+baseline epoch 5/15: train loss 3.248 acc 0.245 | val loss 2.853 acc 0.262 | 44s
+baseline epoch 6/15: train loss 3.163 acc 0.265 | val loss 2.654 acc 0.264 | 46s
+baseline epoch 7/15: train loss 3.040 acc 0.288 | val loss 2.583 acc 0.280 | 45s
+baseline epoch 8/15: train loss 2.898 acc 0.332 | val loss 2.558 acc 0.275 | 45s
+baseline epoch 9/15: train loss 2.788 acc 0.366 | val loss 2.523 acc 0.295 | 45s
+baseline epoch 10/15: train loss 2.697 acc 0.392 | val loss 2.483 acc 0.281 | 46s
+baseline epoch 11/15: train loss 2.611 acc 0.411 | val loss 2.495 acc 0.289 | 45s
+baseline epoch 12/15: train loss 2.540 acc 0.430 | val loss 2.441 acc 0.297 | 45s
+baseline epoch 13/15: train loss 2.449 acc 0.454 | val loss 2.501 acc 0.277 | 47s
+baseline epoch 14/15: train loss 2.379 acc 0.464 | val loss 2.470 acc 0.293 | 45s
+baseline epoch 15/15: train loss 2.302 acc 0.483 | val loss 2.432 acc 0.296 | 45s
+Best epoch 12; checkpoint saved to runs/baseline/best.pt

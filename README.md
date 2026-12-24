@@ -10,8 +10,50 @@ giving the most common answer.
 ## Results
 
 <!-- RESULTS:START -->
-**Not run yet.** No results are reported until the evaluation has been run and its output saved in `results/`.
+Test split: 1,363 questions about 682 images. The models choose among 605 answers seen in training. 93 test questions have an answer that never appears in training; they count as wrong.
+
+| Model | Test accuracy | 95% CI | Gain over majority, points (95% CI) | Trainable parameters | Latency, median (p95) |
+|---|---|---|---|---|---|
+| Majority answer | 18.0% (246/1363) | 16.0% to 20.1% | – | – | – |
+| ResNet50 + LSTM | 29.9% (407/1363) | 27.4% to 32.3% | +11.8 (+8.9 to +14.8) | 20.89 M | 7 ms (7 ms) |
+| ResNet50 + BERT | 30.6% (417/1363) | 28.1% to 33.1% | +12.5 (+10.2 to +14.9) | 85.91 M | 18 ms (26 ms) |
+| Frozen CLIP + gated fusion | 29.0% (395/1363) | 26.5% to 31.5% | +10.9 (+8.2 to +13.6) | 1.14 M | 19 ms (25 ms) |
+
+Accuracy by question type:
+
+| Model | choose (n=164) | compare (n=41) | logical (n=159) | query (n=701) | verify (n=298) |
+|---|---|---|---|---|---|
+| Majority answer | 0.0% | 43.9% | 42.8% | 0.0% | 53.7% |
+| ResNet50 + LSTM | 32.3% | 43.9% | 57.9% | 12.7% | 52.0% |
+| ResNet50 + BERT | 26.8% | 41.5% | 45.9% | 17.1% | 54.7% |
+| Frozen CLIP + gated fusion | 22.0% | 39.0% | 60.4% | 13.1% | 52.0% |
+
+The majority baseline always answers "no". Intervals are clustered by image. Latency covers tokenisation and the forward pass, not image decoding, at batch size 1: 100 timed runs after 10 warm-up runs on Tesla T4.
+
+**Question-only baseline: 25.5%** (347/1363, 95% CI 23.1% to 27.8%). It answers from the question's first two words, using the most common training answer, and never sees the image.
+
+| Paired comparison | Difference in accuracy, points (95% CI) |
+|---|---|
+| ResNet50 + LSTM minus Question-only | +4.4 (+1.6 to +7.2) |
+| ResNet50 + BERT minus Question-only | +5.1 (+2.2 to +8.0) |
+| Frozen CLIP + gated fusion minus Question-only | +3.5 (+0.8 to +6.2) |
+| ResNet50 + BERT minus ResNet50 + LSTM | +0.7 (-2.1 to +3.5) |
+| Frozen CLIP + gated fusion minus ResNet50 + LSTM | -0.9 (-3.6 to +1.9) |
+| Frozen CLIP + gated fusion minus ResNet50 + BERT | -1.6 (-4.4 to +1.2) |
 <!-- RESULTS:END -->
+
+![Test accuracy with 95% confidence intervals](results/accuracy.png)
+
+**What this shows**
+
+- All three models beat the majority answer, but only by a few points over guessing from the wording of the
+  question. Most of what they learned appears to be language patterns rather than visual understanding.
+- The three models cannot be told apart: every interval for the difference between two models includes 0.
+- On yes/no `verify` questions, all three score about the same as always answering "no".
+- Training accuracy keeps rising while validation accuracy flattens, so the trained image and text encoders
+  overfit this small dataset (see `results/training_curves.png`).
+
+The question-only baseline was added after the test results were known. It has no tuned settings.
 
 ## Data and splits
 
@@ -49,7 +91,7 @@ Defects fixed from the original version:
 
 ## Reproduce
 
-Tested with Python 3.11. The first command downloads about 509 MB of data; training also downloads the
+The published results come from a Colab Tesla T4, where training took about 31 minutes. The data command downloads about 509 MB of data; training also downloads the
 pretrained ResNet50, BERT and CLIP weights.
 
 ```bash
@@ -59,18 +101,20 @@ python -m vqa.train --model baseline
 python -m vqa.train --model bert
 python -m vqa.train --model clip
 python -m vqa.evaluate
+python -m vqa.analyze
 python -m vqa.report
 pytest
 ```
 
-`vqa.evaluate` writes `results/metrics.json` and one CSV of predictions per model. `vqa.report` generates the
-tables above and all charts from those files. `VQA.ipynb` walks through the results.
+`vqa.evaluate` writes `results/metrics.json` and one CSV of predictions per model. `vqa.analyze`
+adds the question-only baseline and paired differences. `vqa.report` generates the tables above and all charts from those files. `VQA.ipynb` walks through the results.
 
 ## Limitations
 
 - The subset is a small part of GQA, so the scores are not comparable with published GQA results.
 - Answers are chosen from those seen in training. The models cannot produce any other answer.
 - Each model is trained with one seed, so small differences between models may be noise.
+- Whether each model uses the image was not tested directly, for example by swapping images between questions.
 - The baseline's LSTM also reads padding tokens, as in the original design.
 
 ## License and credits

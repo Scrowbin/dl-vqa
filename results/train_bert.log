@@ -1,0 +1,34 @@
+All 2730 train/val images open correctly
+4771 train and 679 val questions, 1394 words, 605 answers, majority answer 'no', device cuda
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4357.53it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+bert: 85,914,461 trainable parameters
+bert epoch 1/15: train loss 4.472 acc 0.208 | val loss 3.075 acc 0.262 | 79s
+bert epoch 2/15: train loss 3.392 acc 0.265 | val loss 2.764 acc 0.259 | 79s
+bert epoch 3/15: train loss 3.185 acc 0.324 | val loss 2.657 acc 0.275 | 78s
+bert epoch 4/15: train loss 3.031 acc 0.375 | val loss 2.639 acc 0.293 | 77s
+bert epoch 5/15: train loss 2.891 acc 0.409 | val loss 2.563 acc 0.261 | 77s
+bert epoch 6/15: train loss 2.752 acc 0.426 | val loss 2.488 acc 0.280 | 78s
+bert epoch 7/15: train loss 2.592 acc 0.451 | val loss 2.475 acc 0.303 | 78s
+bert epoch 8/15: train loss 2.483 acc 0.473 | val loss 2.443 acc 0.280 | 77s
+bert epoch 9/15: train loss 2.368 acc 0.491 | val loss 2.561 acc 0.289 | 78s
+bert epoch 10/15: train loss 2.253 acc 0.507 | val loss 2.437 acc 0.287 | 77s
+bert epoch 11/15: train loss 2.132 acc 0.526 | val loss 2.412 acc 0.299 | 78s
+bert epoch 12/15: train loss 2.041 acc 0.538 | val loss 2.443 acc 0.302 | 78s
+bert epoch 13/15: train loss 1.936 acc 0.556 | val loss 2.391 acc 0.315 | 79s
+bert epoch 14/15: train loss 1.839 acc 0.574 | val loss 2.482 acc 0.308 | 78s
+bert epoch 15/15: train loss 1.737 acc 0.598 | val loss 2.426 acc 0.321 | 78s
+Best epoch 15; checkpoint saved to runs/bert/best.pt

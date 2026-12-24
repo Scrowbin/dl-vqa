@@ -2,7 +2,7 @@
 
     python -m vqa.report
 
-Reads results/metrics.json and results/history_<model>.json. Writes results/*.png and the block
+Reads results/metrics.json, analysis.json and history_<model>.json. Writes results/*.png and the block
 between the RESULTS markers in README.md.
 """
 import argparse
@@ -22,6 +22,23 @@ COLOR = "#2a6fbb"
 
 def percent(value):
     return f"{100 * value:.1f}%"
+
+
+def analysis_markdown(analysis):
+    def points(d):
+        low, high = d["ci95"]
+        return f"{100 * d['difference']:+.1f} ({100 * low:+.1f} to {100 * high:+.1f})"
+
+    q = analysis["question_only"]
+    lines = [f"**Question-only baseline: {percent(q['accuracy'])}** ({q['correct']}/{q['n']}, 95% CI "
+             f"{percent(q['ci95'][0])} to {percent(q['ci95'][1])}). It answers from the question's "
+             "first two words, using the most common training answer, and never sees the image.", "",
+             "| Paired comparison | Difference in accuracy, points (95% CI) |", "|---|---|"]
+    names = {**LABELS, "question_only": "Question-only"}
+    for pair, d in analysis["paired_differences"].items():
+        a, b = pair.split(" minus ")
+        lines.append(f"| {names[a]} minus {names[b]} | {points(d)} |")
+    return "\n".join(lines)
 
 
 def results_markdown(metrics):
@@ -115,7 +132,8 @@ def main():
     metrics = json.loads((results / "metrics.json").read_text(encoding="utf-8"))
     histories = [json.loads((results / f"history_{n}.json").read_text(encoding="utf-8"))
                  for n in metrics["models"] if n != "majority"]
-    update_readme(Path(args.readme), results_markdown(metrics))
+    analysis = json.loads((results / "analysis.json").read_text(encoding="utf-8"))
+    update_readme(Path(args.readme), f"{results_markdown(metrics)}\n\n{analysis_markdown(analysis)}")
     plot_accuracy(metrics, results / "accuracy.png")
     if histories:
         plot_history(histories, results / "training_curves.png")

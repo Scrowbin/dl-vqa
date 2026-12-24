@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from vqa.report import END, START, results_markdown
+from vqa.report import END, START, analysis_markdown, results_markdown
 
 ROOT = Path(__file__).parent.parent
 METRICS = ROOT / "results" / "metrics.json"
@@ -15,7 +15,9 @@ pytestmark = pytest.mark.skipif(not METRICS.exists(), reason="no saved evaluatio
 def test_readme_matches_metrics():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     published = readme.split(START)[1].split(END)[0].strip()
-    assert published == results_markdown(json.loads(METRICS.read_text(encoding="utf-8"))).strip()
+    metrics = json.loads(METRICS.read_text(encoding="utf-8"))
+    analysis = json.loads((METRICS.parent / "analysis.json").read_text(encoding="utf-8"))
+    assert published == f"{results_markdown(metrics)}\n\n{analysis_markdown(analysis)}"
 
 
 def test_metrics_match_saved_predictions():

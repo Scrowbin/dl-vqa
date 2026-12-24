@@ -1,0 +1,187 @@
+{
+  "test_questions": 1363,
+  "test_images": 682,
+  "answer_classes": 605,
+  "test_answers_not_in_training": 93,
+  "majority_answer": "no",
+  "hardware": {
+    "device": "cuda",
+    "cpu": "x86_64",
+    "gpu": "Tesla T4",
+    "threads": 1,
+    "torch": "2.14.1+cu130"
+  },
+  "models": {
+    "majority": {
+      "accuracy": 0.18048422597212033,
+      "ci95": [
+        0.16038013352827515,
+        0.2005883184159655
+      ],
+      "correct": 246,
+      "n": 1363,
+      "gain_over_majority": 0.0,
+      "gain_ci95": [
+        0.0,
+        0.0
+      ],
+      "by_question_type": {
+        "choose": {
+          "accuracy": 0.0,
+          "n": 164
+        },
+        "compare": {
+          "accuracy": 0.43902439024390244,
+          "n": 41
+        },
+        "logical": {
+          "accuracy": 0.4276729559748428,
+          "n": 159
+        },
+        "query": {
+          "accuracy": 0.0,
+          "n": 701
+        },
+        "verify": {
+          "accuracy": 0.5369127516778524,
+          "n": 298
+        }
+      }
+    },
+    "baseline": {
+      "accuracy": 0.29860601614086574,
+      "ci95": [
+        0.27416559640585064,
+        0.32304643587588083
+      ],
+      "correct": 407,
+      "n": 1363,
+      "gain_over_majority": 0.11812179016874541,
+      "gain_ci95": [
+        0.0885881918158685,
+        0.14765538852162233
+      ],
+      "by_question_type": {
+        "choose": {
+          "accuracy": 0.3231707317073171,
+          "n": 164
+        },
+        "compare": {
+          "accuracy": 0.43902439024390244,
+          "n": 41
+        },
+        "logical": {
+          "accuracy": 0.5786163522012578,
+          "n": 159
+        },
+        "query": {
+          "accuracy": 0.12696148359486448,
+          "n": 701
+        },
+        "verify": {
+          "accuracy": 0.5201342281879194,
+          "n": 298
+        }
+      },
+      "trainable_parameters": 20889589,
+      "best_epoch": 12,
+      "latency": {
+        "median_ms": 6.655967999904533,
+        "p95_ms": 6.991585999912786,
+        "batch_size": 1,
+        "warmup_runs": 10,
+        "timed_runs": 100
+      }
+    },
+    "bert": {
+      "accuracy": 0.30594277329420394,
+      "ci95": [
+        0.2813368697279662,
+        0.3305486768604417
+      ],
+      "correct": 417,
+      "n": 1363,
+      "gain_over_majority": 0.12545854732208364,
+      "gain_ci95": [
+        0.10171064371234892,
+        0.14920645093181836
+      ],
+      "by_question_type": {
+        "choose": {
+          "accuracy": 0.2682926829268293,
+          "n": 164
+        },
+        "compare": {
+          "accuracy": 0.4146341463414634,
+          "n": 41
+        },
+        "logical": {
+          "accuracy": 0.4591194968553459,
+          "n": 159
+        },
+        "query": {
+          "accuracy": 0.17118402282453637,
+          "n": 701
+        },
+        "verify": {
+          "accuracy": 0.5469798657718121,
+          "n": 298
+        }
+      },
+      "trainable_parameters": 85914461,
+      "best_epoch": 15,
+      "latency": {
+        "median_ms": 18.298417499863717,
+        "p95_ms": 25.881532999846968,
+        "batch_size": 1,
+        "warmup_runs": 10,
+        "timed_runs": 100
+      }
+    },
+    "clip": {
+      "accuracy": 0.28980190755685986,
+      "ci95": [
+        0.2647121768373585,
+        0.31489163827636124
+      ],
+      "correct": 395,
+      "n": 1363,
+      "gain_over_majority": 0.10931768158473955,
+      "gain_ci95": [
+        0.08245650616357614,
+        0.13617885700590296
+      ],
+      "by_question_type": {
+        "choose": {
+          "accuracy": 0.21951219512195122,
+          "n": 164
+        },
+        "compare": {
+          "accuracy": 0.3902439024390244,
+          "n": 41
+        },
+        "logical": {
+          "accuracy": 0.6037735849056604,
+          "n": 159
+        },
+        "query": {
+          "accuracy": 0.1312410841654779,
+          "n": 701
+        },
+        "verify": {
+          "accuracy": 0.5201342281879194,
+          "n": 298
+        }
+      },
+      "trainable_parameters": 1139487,
+      "best_epoch": 15,
+      "latency": {
+        "median_ms": 18.703552500255682,
+        "p95_ms": 24.844627999755176,
+        "batch_size": 1,
+        "warmup_runs": 10,
+        "timed_runs": 100
+      }
+    }
+  }
+}
